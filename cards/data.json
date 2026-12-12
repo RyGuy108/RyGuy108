@@ -1,65 +1,65 @@
 {
   "login": "RyGuy108",
   "name": "Ryan Shankar",
-  "pullRequests": 85,
-  "projects": 31,
-  "mergedPRs": 57,
-  "contributions": 422,
+  "pullRequests": 67,
+  "projects": 30,
+  "mergedPRs": 39,
+  "contributions": 362,
   "languages": 21,
-  "activeDays": 37,
+  "activeDays": 36,
   "languageShares": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.4886824992702117
+      "share": 0.5046675278079564
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.2314730659672367
+      "share": 0.23904465605022765
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 0.08019076384925668
+      "share": 0.08007920046839889
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.0664012029161528
-    },
-    {
-      "name": "JavaScript",
-      "color": "#f1e05a",
-      "share": 0.056466549442141696
+      "share": 0.06857321669839463
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 0.03317286325173665
+      "share": 0.03400555933192478
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "share": 0.028590181310910092
     },
     {
       "name": "Other",
       "color": null,
-      "share": 0.043613055303263766
+      "share": 0.04503965833218751
     }
   ],
   "highlights": {
     "since": 2022,
-    "contributions": 438,
+    "contributions": 378,
     "privateContributions": 0,
     "privateShare": 0,
-    "commits": 321,
-    "prsOpened": 85,
-    "prsMerged": 57,
+    "commits": 280,
+    "prsOpened": 67,
+    "prsMerged": 39,
     "reviews": 0,
     "issues": 0,
-    "reposCreated": 31,
-    "activeDays": 45,
+    "reposCreated": 30,
+    "activeDays": 44,
     "longestStreak": 6,
     "busiestDay": {
-      "date": "2026-12-12",
-      "count": 67
+      "date": "2026-11-19",
+      "count": 61
     },
     "busiestMonth": {
       "name": "November 2026",
@@ -72,12 +72,12 @@
         "commits": 109
       },
       {
-        "name": "claude-extension",
-        "commits": 41
-      },
-      {
         "name": "research-atlas",
         "commits": 39
+      },
+      {
+        "name": "dotfiles",
+        "commits": 17
       }
     ],
     "hours": [
@@ -92,14 +92,14 @@
       2,
       20,
       18,
-      19,
-      32,
-      13,
+      15,
+      5,
+      7,
       14,
       16,
       15,
-      16,
-      36,
+      13,
+      35,
       7,
       31,
       28,
@@ -108,9 +108,9 @@
     ],
     "persona": {
       "name": "Evening coder",
-      "share": 0.47058823529411764,
+      "share": 0.524822695035461,
       "peakHour": 18,
-      "commits": 323
+      "commits": 282
     },
     "timeZone": "America/Chicago"
   }
