@@ -1,56 +1,56 @@
 {
   "login": "RyGuy108",
   "name": "Ryan Shankar",
-  "pullRequests": 83,
+  "pullRequests": 85,
   "projects": 31,
   "mergedPRs": 56,
-  "contributions": 419,
+  "contributions": 421,
   "languages": 21,
   "activeDays": 37,
   "languageShares": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.4893304163602943
+      "share": 0.4886824992702117
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.23177996329946768
+      "share": 0.2314730659672367
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 0.08030224814623504
+      "share": 0.08019076384925668
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.06648924059754238
+      "share": 0.0664012029161528
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.055238729498737454
+      "share": 0.056466549442141696
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 0.03318852265726625
+      "share": 0.03317286325173665
     },
     {
       "name": "Other",
       "color": null,
-      "share": 0.04367087944045693
+      "share": 0.043613055303263766
     }
   ],
   "wrapped": {
     "year": 2026,
-    "contributions": 419,
+    "contributions": 421,
     "privateContributions": 0,
     "privateShare": 0,
     "commits": 308,
-    "prsOpened": 83,
+    "prsOpened": 85,
     "prsMerged": 56,
     "reviews": 0,
     "issues": 0,
@@ -59,7 +59,7 @@
     "longestStreak": 6,
     "busiestDay": {
       "date": "2026-12-12",
-      "count": 64
+      "count": 66
     },
     "busiestMonth": {
       "name": "November",
@@ -78,7 +78,7 @@
       6,
       9,
       178,
-      121
+      123
     ],
     "topRepos": [
       {
