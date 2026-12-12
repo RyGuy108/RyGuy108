@@ -44,42 +44,28 @@
       "share": 0.043613055303263766
     }
   ],
-  "wrapped": {
-    "year": 2026,
-    "contributions": 421,
+  "highlights": {
+    "since": 2022,
+    "contributions": 437,
     "privateContributions": 0,
     "privateShare": 0,
-    "commits": 308,
+    "commits": 320,
     "prsOpened": 85,
     "prsMerged": 56,
     "reviews": 0,
     "issues": 0,
-    "reposCreated": 28,
-    "activeDays": 37,
+    "reposCreated": 31,
+    "activeDays": 45,
     "longestStreak": 6,
     "busiestDay": {
       "date": "2026-12-12",
       "count": 66
     },
     "busiestMonth": {
-      "name": "November",
+      "name": "November 2026",
       "count": 178
     },
     "busiestWeekday": "Monday",
-    "monthly": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      105,
-      6,
-      9,
-      178,
-      123
-    ],
     "topRepos": [
       {
         "name": "potted",
@@ -95,7 +81,7 @@
       }
     ],
     "hours": [
-      11,
+      12,
       3,
       0,
       0,
@@ -105,26 +91,26 @@
       7,
       2,
       20,
-      17,
-      17,
-      31,
+      18,
+      19,
+      32,
       13,
       14,
       15,
       15,
       16,
       36,
-      6,
+      7,
       31,
-      27,
-      20,
-      9
+      28,
+      21,
+      13
     ],
     "persona": {
       "name": "Evening coder",
-      "share": 0.46774193548387094,
+      "share": 0.4720496894409938,
       "peakHour": 18,
-      "commits": 310
+      "commits": 322
     },
     "timeZone": "America/Chicago"
   }
