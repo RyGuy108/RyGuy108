@@ -1,7 +1,7 @@
 // One layout, dressed three ways: "meadow" (soft pastel hills), "night"
 // (a starry sky) and "clean" (plain GitHub look). All artwork is drawn here.
 
-import { esc, fmt, pct, scoreInfo, wrappedFacts, MONTH_LETTERS } from "./common.mjs";
+import { esc, fmt, scoreInfo, highlightFacts, HOUR_MARKS } from "./common.mjs";
 
 const SANS = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif";
 const SERIF = "'Iowan Old Style', Palatino, Georgia, 'Times New Roman', serif";
@@ -121,10 +121,10 @@ export function statsCard(look, stats, updated) {
 `;
 }
 
-export function wrappedCard(look, stats, updated) {
+export function highlightsCard(look, stats, updated) {
   const t = LOOKS[look];
-  const w = stats.wrapped;
-  const f = wrappedFacts(stats);
+  const w = stats.highlights;
+  const f = highlightFacts(stats);
   const W = 840, H = 500;
   const panel = (x, y, pw, ph) => `<rect x="${x}" y="${y}" width="${pw}" height="${ph}" rx="12" fill="${t.panel}" stroke="${t.panelStroke}"/>`;
 
@@ -142,21 +142,21 @@ export function wrappedCard(look, stats, updated) {
   const langs = stats.languageShares.slice(0, 3).map((l, i) =>
     `<text x="40" y="${266 + i * 19}" class="label"><tspan fill="${esc(l.color || t.muted)}">●</tspan> ${esc(l.name)} <tspan class="small">${(100 * l.share).toFixed(1)}%</tspan></text>`).join("\n  ");
 
-  const max = Math.max(1, ...w.monthly);
-  const bars = w.monthly.map((v, i) => {
-    const bw = 44, gap = (760 - 12 * bw) / 11, x = 40 + i * (bw + gap);
+  const max = Math.max(1, ...w.hours);
+  const bars = w.hours.map((v, i) => {
+    const bw = 26, gap = (760 - 24 * bw) / 23, x = 40 + i * (bw + gap);
     const h = Math.max(2, (v / max) * 62);
-    return `<rect x="${x.toFixed(1)}" y="${(410 - h).toFixed(1)}" width="${bw}" height="${h.toFixed(1)}" rx="5" fill="${t.bar}" opacity="${v ? 0.95 : 0.35}"/>` +
-      `<text x="${(x + bw / 2).toFixed(1)}" y="428" class="tiny" text-anchor="middle">${MONTH_LETTERS[i]}</text>`;
+    const mark = HOUR_MARKS[i] ? `<text x="${(x + bw / 2).toFixed(1)}" y="428" class="tiny" text-anchor="middle">${HOUR_MARKS[i]}</text>` : "";
+    return `<rect x="${x.toFixed(1)}" y="${(410 - h).toFixed(1)}" width="${bw}" height="${h.toFixed(1)}" rx="4" fill="${t.bar}" opacity="${v ? 0.95 : 0.35}"/>` + mark;
   }).join("");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
-  <title id="t">${w.year} Wrapped</title>
-  <desc id="d">${esc(stats.name)}'s ${w.year} on GitHub: ${fmt(w.contributions)} contributions, ${esc(f.privateLine)}. ${f.tiles.map(([l, v]) => `${l}: ${v}`).join(", ")}. ${f.highlights.map(([l, v]) => `${l}: ${v}`).join(", ")}. ${esc(f.persona)}, ${esc(f.personaLine)}.</desc>
+  <title id="t">All-time highlights</title>
+  <desc id="d">${esc(stats.name)} on GitHub ${esc(f.sinceLine)}: ${fmt(w.contributions)} contributions, ${esc(f.privateLine)}. ${f.tiles.map(([l, v]) => `${l}: ${v}`).join(", ")}. ${f.highlights.map(([l, v]) => `${l}: ${v}`).join(", ")}. ${esc(f.persona)}, ${esc(f.personaLine)}.</desc>
   ${style(t)}
   ${t.background(W, H)}
-  <text x="40" y="52" class="title" font-size="26">${w.year} <tspan class="accent">Wrapped</tspan></text>
-  <text x="40" y="74" class="small">${esc(stats.name)}'s year on GitHub</text>
+  <text x="40" y="52" class="title" font-size="26">All-time <tspan class="accent">highlights</tspan></text>
+  <text x="40" y="74" class="small">${esc(stats.name)} on GitHub, ${esc(f.sinceLine)}</text>
   ${panel(28, 86, 252, 238)}
   <text x="40" y="136" class="big">${fmt(w.contributions)}</text>
   <text x="40" y="156" class="label">contributions</text>
@@ -171,7 +171,7 @@ export function wrappedCard(look, stats, updated) {
   ${highlights}
   <text x="572" y="226" class="small">Top public repos</text>
   ${repos}
-  <text x="40" y="342" class="small">Contributions by month</text>
+  <text x="40" y="342" class="small">Commits by hour of day (${esc(w.timeZone)})</text>
   ${bars}
   <text x="40" y="452" class="small">From GitHub's API · private work counted only as totals · updated ${esc(updated)}</text>
 </svg>

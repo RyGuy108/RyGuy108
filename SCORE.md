@@ -38,12 +38,12 @@ Stars and followers are left out on purpose. The title under the score is
 "Prolific builder" from 90, "Steady shipper" from 75, "Rising builder" from 50.
 Everything is in [`scripts/score.mjs`](scripts/score.mjs).
 
-## Wrapped
+## All-time highlights
 
-The wrapped card covers the current calendar year (the year before, during
-January): contributions, how many were in private repos, commits, pull requests
-opened and merged, new repos, active days, longest streak, busiest day and month,
-top public repos, top languages, and commits by month. The "coding personality"
+The highlights card covers every year GitHub has contributions for:
+contributions, how many were in private repos, commits, pull requests opened and
+merged, new repos, active days, longest streak, busiest day and month, favorite
+weekday, top public repos, and commits by hour of day. The "coding personality"
 comes from the times of my commits to public repos, in the time zone set in
 [`profile.config.json`](profile.config.json). Private repos only ever appear as
 totals, never by name.

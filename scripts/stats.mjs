@@ -79,25 +79,40 @@ export function persona(hours) {
   return { name: top.name, share: top.commits / total, peakHour, commits: total };
 }
 
+function sum(items, f) {
+  return items.reduce((a, x) => a + f(x), 0);
+}
+
 export function computeStats(raw, { timeZone = "UTC" } = {}) {
-  const { user, repos, year } = raw;
+  const { user, repos, years } = raw;
   const pastDays = calendarDays(user.past);
-  const yearDays = calendarDays(user.year).filter((d) => d.date.startsWith(`${year}-`));
   const totals = languageTotals(repos);
 
-  const months = Array(12).fill(0);
+  // All-time: every contribution year GitHub reports, joined end to end.
+  const days = years.flatMap((y) => calendarDays(y).filter((d) => d.date.startsWith(`${y.year}-`)));
+  const months = new Map();
   const weekdays = Array(7).fill(0);
-  for (const d of yearDays) {
-    months[Number(d.date.slice(5, 7)) - 1] += d.contributionCount;
+  for (const d of days) {
+    const key = d.date.slice(0, 7);
+    months.set(key, (months.get(key) ?? 0) + d.contributionCount);
     weekdays[new Date(`${d.date}T00:00:00Z`).getUTCDay()] += d.contributionCount;
   }
-  const busiestDay = maxBy(yearDays, (d) => d.contributionCount);
-  const busiestMonth = months.indexOf(Math.max(...months));
+  const busiestDay = maxBy(days, (d) => d.contributionCount);
+  const busiestMonth = maxBy([...months.entries()], ([, v]) => v);
   const busiestWeekday = weekdays.indexOf(Math.max(...weekdays));
 
-  const yearTotal = user.year.contributionCalendar.totalContributions;
-  const yearPrivate = user.year.restrictedContributionsCount;
+  const repoCommits = new Map();
+  for (const y of years) {
+    for (const r of y.commitContributionsByRepository) {
+      if (r.repository.isPrivate) continue;
+      repoCommits.set(r.repository.name, (repoCommits.get(r.repository.name) ?? 0) + r.contributions.totalCount);
+    }
+  }
+
+  const contributions = sum(years, (y) => y.contributionCalendar.totalContributions);
+  const privateContributions = sum(years, (y) => y.restrictedContributionsCount);
   const hours = codingHours(repos, timeZone);
+  const activeYears = years.filter((y) => y.contributionCalendar.totalContributions > 0).map((y) => y.year);
 
   return {
     login: user.login,
@@ -110,29 +125,27 @@ export function computeStats(raw, { timeZone = "UTC" } = {}) {
     languages: totals.length,
     activeDays: pastDays.filter((d) => d.contributionCount > 0).length,
     languageShares: languageShares(totals),
-    // Wrapped
-    wrapped: {
-      year,
-      contributions: yearTotal,
-      privateContributions: yearPrivate,
-      privateShare: yearTotal ? yearPrivate / yearTotal : 0,
-      commits: user.year.totalCommitContributions,
-      prsOpened: user.year.totalPullRequestContributions,
-      prsMerged: raw.mergedThisYear,
-      reviews: user.year.totalPullRequestReviewContributions,
-      issues: user.year.totalIssueContributions,
-      reposCreated: user.year.totalRepositoryContributions,
-      activeDays: yearDays.filter((d) => d.contributionCount > 0).length,
-      longestStreak: longestStreak(yearDays),
+    // All-time highlights
+    highlights: {
+      since: activeYears.length ? Math.min(...activeYears) : null,
+      contributions,
+      privateContributions,
+      privateShare: contributions ? privateContributions / contributions : 0,
+      commits: sum(years, (y) => y.totalCommitContributions),
+      prsOpened: sum(years, (y) => y.totalPullRequestContributions),
+      prsMerged: user.mergedAllTime.totalCount,
+      reviews: sum(years, (y) => y.totalPullRequestReviewContributions),
+      issues: sum(years, (y) => y.totalIssueContributions),
+      reposCreated: sum(years, (y) => y.totalRepositoryContributions),
+      activeDays: days.filter((d) => d.contributionCount > 0).length,
+      longestStreak: longestStreak(days),
       busiestDay: busiestDay && busiestDay.contributionCount > 0
         ? { date: busiestDay.date, count: busiestDay.contributionCount } : null,
-      busiestMonth: months[busiestMonth] > 0 ? { name: MONTHS[busiestMonth], count: months[busiestMonth] } : null,
+      busiestMonth: busiestMonth && busiestMonth[1] > 0
+        ? { name: `${MONTHS[Number(busiestMonth[0].slice(5, 7)) - 1]} ${busiestMonth[0].slice(0, 4)}`, count: busiestMonth[1] } : null,
       busiestWeekday: weekdays[busiestWeekday] > 0 ? WEEKDAYS[busiestWeekday] : null,
-      monthly: months,
-      topRepos: user.year.commitContributionsByRepository
-        .filter((r) => !r.repository.isPrivate)
-        .slice(0, 3)
-        .map((r) => ({ name: r.repository.name, commits: r.contributions.totalCount })),
+      topRepos: [...repoCommits.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3)
+        .map(([name, commits]) => ({ name, commits })),
       hours,
       persona: persona(hours),
       timeZone,

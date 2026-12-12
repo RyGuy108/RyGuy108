@@ -31,18 +31,18 @@ const updated = new Date().toISOString().slice(0, 10);
 await mkdir("cards", { recursive: true });
 await writeFile("cards/data.json", JSON.stringify(stats, null, 2) + "\n");
 await writeFile("cards/stats.svg", theme.statsCard(stats, updated));
-await writeFile("cards/wrapped.svg", theme.wrappedCard(stats, updated));
+await writeFile("cards/highlights.svg", theme.highlightsCard(stats, updated));
 
 if (args.includes("--all-themes")) {
   await mkdir("cards/previews", { recursive: true });
   for (const [name, t] of Object.entries(THEMES)) {
     await writeFile(`cards/previews/${name}-stats.svg`, t.statsCard(stats, updated));
-    await writeFile(`cards/previews/${name}-wrapped.svg`, t.wrappedCard(stats, updated));
+    await writeFile(`cards/previews/${name}-highlights.svg`, t.highlightsCard(stats, updated));
   }
 }
 
 const { score, parts } = builderScore(stats);
 console.log(`Theme: ${config.theme}. Builder score: ${score}/100`);
 for (const p of parts) console.log(`  ${p.label}: ${p.value} (credit ${(100 * p.credit).toFixed(0)}%, weight ${p.weight})`);
-const w = stats.wrapped;
-console.log(`Wrapped ${w.year}: ${w.contributions} contributions, ${w.privateContributions} private, ${w.commits} commits, ${w.prsOpened} PRs, ${w.prsMerged} merged, persona ${w.persona?.name}`);
+const h = stats.highlights;
+console.log(`All time since ${h.since}: ${h.contributions} contributions, ${h.privateContributions} private, ${h.commits} commits, ${h.prsOpened} PRs, ${h.prsMerged} merged, persona ${h.persona?.name}`);

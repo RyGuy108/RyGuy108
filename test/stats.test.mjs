@@ -20,26 +20,29 @@ test("score inputs come straight from the API data", () => {
   assert.equal(stats.activeDays, 3);
 });
 
-test("wrapped stats cover only the wrapped year", () => {
-  const w = stats.wrapped;
-  assert.equal(w.contributions, 15);
-  assert.equal(w.privateContributions, 4);
-  assert.equal(w.activeDays, 4); // the 2025-12-31 day is outside the year
-  assert.deepEqual(w.busiestDay, { date: "2026-03-04", count: 9 });
-  assert.equal(w.busiestMonth.name, "March");
-  assert.equal(w.prsMerged, 5);
+test("highlights add up every contribution year", () => {
+  const h = stats.highlights;
+  assert.equal(h.since, 2025); // 2024 had no contributions
+  assert.equal(h.contributions, 102 + 15);
+  assert.equal(h.privateContributions, 5);
+  assert.equal(h.commits, 14);
+  assert.equal(h.activeDays, 6); // 2026-01-01 counts once, from the 2026 year
+  assert.equal(h.longestStreak, 4); // Dec 30, Dec 31, Jan 1, Jan 2
+  assert.deepEqual(h.busiestDay, { date: "2026-03-04", count: 9 });
+  assert.equal(h.busiestMonth.name, "March 2026");
+  assert.equal(h.prsMerged, 9);
+  assert.deepEqual(h.topRepos, [{ name: "b", commits: 8 }, { name: "a", commits: 7 }]);
 });
 
 test("private repos never appear by name", () => {
-  assert.deepEqual(stats.wrapped.topRepos.map((r) => r.name), ["a", "b"]);
-  for (const t of Object.values(THEMES)) assert.ok(!t.wrappedCard(stats, "2026-12-12").includes("secret"));
+    for (const t of Object.values(THEMES)) assert.ok(!t.highlightsCard(stats, "2026-12-12").includes("secret"));
 });
 
 test("commit hours use the configured time zone", () => {
   // 04:10Z and 05:30Z are 10 PM and 11 PM the evening before in Chicago.
-  assert.equal(stats.wrapped.hours[22], 1);
-  assert.equal(stats.wrapped.hours[23], 1);
-  assert.equal(persona(stats.wrapped.hours).name, "Evening coder");
+  assert.equal(stats.highlights.hours[22], 1);
+  assert.equal(stats.highlights.hours[23], 1);
+  assert.equal(persona(stats.highlights.hours).name, "Evening coder");
 });
 
 test("language shares leave out notebooks", () => {
@@ -53,7 +56,9 @@ test("every theme escapes text and says the score is not a GitHub rank", () => {
     const card = t.statsCard(stats, "2026-12-12");
     assert.ok(card.includes("not a GitHub rank"), name);
     assert.ok(!card.includes("Octo <Cat>"), name);
-    assert.ok(t.wrappedCard(stats, "2026-12-12").includes("2026"), name);
+    const hl = t.highlightsCard(stats, "2026-12-12");
+    assert.ok(hl.includes("since 2025"), name);
+    assert.ok(!/wrapped/i.test(hl), name);
   }
   assert.equal(esc(`"<&>'`), "&quot;&lt;&amp;&gt;&#39;");
 });

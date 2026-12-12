@@ -30,15 +30,13 @@ export function scoreInfo(stats) {
   return { score, parts, title: scoreTitle(score) };
 }
 
-export function asciiBanner(word, year) {
-  const rows = BANNER[word].map((r) => r);
-  for (const digit of String(year)) BANNER[digit].forEach((r, i) => { rows[i] += " " + r; });
-  return rows;
+export function asciiBanner(word) {
+  return BANNER[word];
 }
 
-// Short, plain lines that every theme shows on the wrapped card.
-export function wrappedFacts(stats) {
-  const w = stats.wrapped;
+// Short, plain lines that every theme shows on the highlights card.
+export function highlightFacts(stats) {
+  const w = stats.highlights;
   const p = w.persona;
   return {
     privateLine: w.privateContributions > 0
@@ -57,9 +55,11 @@ export function wrappedFacts(stats) {
       ["Busiest month", w.busiestMonth ? `${w.busiestMonth.name} · ${fmt(w.busiestMonth.count)}` : "—"],
       ["Favorite day", w.busiestWeekday ?? "—"],
     ],
+    sinceLine: w.since ? `since ${w.since}` : "all time",
     persona: p ? p.name : "Still deciding",
     personaLine: p ? `most commits around ${hourLabel(p.peakHour)} ${zoneLabel(w.timeZone)}` : "no public commits yet",
   };
 }
 
-export const MONTH_LETTERS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
+// Labels under the 24 hourly bars: midnight, 6 AM, noon, 6 PM.
+export const HOUR_MARKS = { 0: "12a", 6: "6a", 12: "12p", 18: "6p" };

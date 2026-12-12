@@ -1,6 +1,6 @@
 // "terminal": a retro shell session drawn in ASCII.
 
-import { esc, fmt, pct, scoreInfo, wrappedFacts, asciiBanner, MONTH_LETTERS } from "./common.mjs";
+import { esc, fmt, pct, scoreInfo, highlightFacts, asciiBanner } from "./common.mjs";
 
 const C = { bg: "#0d1110", fg: "#b8f2c4", dim: "#5f8f6b", hi: "#7dffa1", amber: "#ffcc66", pink: "#ff8fb1", rule: "#21302a" };
 const MONO = "'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace";
@@ -50,15 +50,16 @@ export function statsCard(stats, updated) {
 `;
 }
 
-export function wrappedCard(stats, updated) {
-  const w = stats.wrapped;
-  const f = wrappedFacts(stats);
+export function highlightsCard(stats, updated) {
+  const w = stats.highlights;
+  const f = highlightFacts(stats);
   const W = 840, H = 480;
   const user = stats.login.toLowerCase();
   const L = 22, R = 440; // left and right column x
-  const out = [line(L, 0, [[`${user}@github`, "hi"], [":~$ ", "dim"], [`cat wrapped-${w.year}.txt`, ""]])];
+  const out = [line(L, 0, [[`${user}@github`, "hi"], [":~$ ", "dim"], ["git log --all-time --stats", ""]])];
 
-  asciiBanner("WRAPPED", w.year).forEach((r, i) => out.push(line(L, 1.2 + i, [[r, i % 2 ? "amber" : "hi"]])));
+  asciiBanner("ALL TIME").forEach((r, i) => out.push(line(L, 1.2 + i, [[r, i % 2 ? "amber" : "hi"]])));
+  out.push(line(R, 2.7, [[`# ${f.sinceLine}`, "dim"]]));
 
   // Left column
   out.push(line(L, 6, [[dots("contributions", fmt(w.contributions), 34), "dim"], [fmt(w.contributions), "hi"]]));
@@ -81,20 +82,20 @@ export function wrappedCard(stats, updated) {
   });
   out.push(line(R, 12, [["top public repos", "amber"]]));
   w.topRepos.forEach((r, i) => out.push(line(R, 13 + i, [[` ${i + 1}. `, "dim"], [r.name, "hi"], [` (${fmt(r.commits)} commits)`, "dim"]])));
-  const max = Math.max(1, ...w.monthly);
-  const spark = w.monthly.map((v) => (v ? SPARK[Math.min(7, Math.floor((v / max) * 7.999))] : " ")).join("  ");
-  out.push(line(R, 16.4, [["contributions by month", "amber"]]));
+  const max = Math.max(1, ...w.hours);
+  const spark = w.hours.map((v) => (v ? SPARK[Math.min(7, Math.floor((v / max) * 7.999))] : "·")).join("");
+  out.push(line(R, 16.4, [["commits by hour", "amber"]]));
   out.push(line(R, 17.6, [[` ${spark}`, "hi"]]));
-  out.push(line(R, 18.6, [[` ${MONTH_LETTERS.join("  ")}`, "dim"]]));
+  out.push(line(R, 18.6, [[" 12a   6a    12p   6p", "dim"]]));
 
   const row = 15.6;
   out.push(line(L, row + 5, [[`# from GitHub's API · private work counted only as totals · updated ${updated}`, "dim"]]));
   out.push(line(L, row + 6, [[`${user}@github`, "hi"], [":~$ ", "dim"], ["█", "hi"]]));
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
-  <title id="t">${w.year} Wrapped</title>
-  <desc id="d">${esc(stats.name)}'s ${w.year} on GitHub: ${fmt(w.contributions)} contributions, ${esc(f.privateLine)}. ${f.tiles.map(([l, v]) => `${l}: ${v}`).join(", ")}. ${f.highlights.map(([l, v]) => `${l}: ${v}`).join(", ")}. ${esc(f.persona)}, ${esc(f.personaLine)}.</desc>
-  ${frame(W, H, `wrapped-${w.year}.txt — zsh`)}
+  <title id="t">All-time highlights</title>
+  <desc id="d">${esc(stats.name)} on GitHub ${esc(f.sinceLine)}: ${fmt(w.contributions)} contributions, ${esc(f.privateLine)}. ${f.tiles.map(([l, v]) => `${l}: ${v}`).join(", ")}. ${f.highlights.map(([l, v]) => `${l}: ${v}`).join(", ")}. ${esc(f.persona)}, ${esc(f.personaLine)}.</desc>
+  ${frame(W, H, "all-time — zsh")}
   ${out.join("\n  ")}
 </svg>
 `;
