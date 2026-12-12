@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/stats.yml"]
+    paths: ["scripts/**", "profile.config.json", ".github/workflows/stats.yml"]
 
 permissions:
   contents: write
@@ -25,7 +25,7 @@ jobs:
           node-version: 22
       - run: npm test --silent
       - name: Generate cards from GitHub data
-        run: node scripts/generate.mjs "${{ github.repository_owner }}"
+        run: node scripts/generate.mjs "${{ github.repository_owner }}" --all-themes
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}

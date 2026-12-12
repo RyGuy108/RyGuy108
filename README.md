@@ -6,16 +6,8 @@ quantitative and financial engineering close behind.
 
 [ryanshankar.dev](https://ryanshankar.dev) · [LinkedIn](https://www.linkedin.com/in/ryan-shankar-5853a1295)
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg">
-    <img src="cards/stats-light.svg" alt="Ryan's GitHub stats and builder score" height="190">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="cards/languages-dark.svg">
-    <img src="cards/languages-light.svg" alt="Most used languages" height="190">
-  </picture>
-</p>
+<p><img src="cards/stats.svg" alt="Ryan's GitHub stats and builder score" width="495"></p>
+<p><img src="cards/highlights.svg" alt="Ryan's all-time GitHub highlights" width="840"></p>
 
 <sub>The builder score is my own formula built from live GitHub data, not a GitHub rank. <a href="SCORE.md">How it works</a>.</sub>
 
