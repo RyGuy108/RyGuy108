@@ -1,8 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { computeStats, longestStreak, languageShares, persona } from "../scripts/stats.mjs";
-import { THEMES } from "../scripts/themes/index.mjs";
-import { esc } from "../scripts/themes/common.mjs";
+import { profileCard, PALETTES } from "../scripts/card.mjs";
+import { esc } from "../scripts/format.mjs";
 import { rawFixture } from "./fixture.mjs";
 
 const stats = computeStats(rawFixture(), { timeZone: "America/Chicago" });
@@ -35,7 +35,8 @@ test("highlights add up every contribution year", () => {
 });
 
 test("private repos never appear by name", () => {
-    for (const t of Object.values(THEMES)) assert.ok(!t.highlightsCard(stats, "2026-12-12").includes("secret"));
+  assert.ok(!stats.highlights.topRepos.some((r) => r.name === "secret"));
+  assert.ok(!profileCard(stats, { about: [], contact: [] }, "x", "2026-12-12").includes("secret"));
 });
 
 test("commit hours use the configured time zone", () => {
@@ -51,14 +52,15 @@ test("language shares leave out notebooks", () => {
   assert.equal(shares[0].share, 0.75);
 });
 
-test("every theme escapes text and says the score is not a GitHub rank", () => {
-  for (const [name, t] of Object.entries(THEMES)) {
-    const card = t.statsCard(stats, "2026-12-12");
+test("the card escapes text, keeps the art, and says the score is not a GitHub rank", () => {
+  const config = { host: "octo@cat", about: [["School", "A & M"]], contact: [["Site", "<x>"]] };
+  const art = "  /\\\n <oo>\n";
+  for (const name of Object.keys(PALETTES)) {
+    const card = profileCard(stats, config, art, "2026-12-12", name);
     assert.ok(card.includes("not a GitHub rank"), name);
-    assert.ok(!card.includes("Octo <Cat>"), name);
-    const hl = t.highlightsCard(stats, "2026-12-12");
-    assert.ok(hl.includes("since 2025"), name);
-    assert.ok(!/wrapped/i.test(hl), name);
+    assert.ok(card.includes("since 2025"), name);
+    assert.ok(card.includes("A &amp; M") && card.includes("&lt;x&gt;") && card.includes("&lt;oo&gt;"), name);
+    assert.ok(!card.includes("Octo <Cat>") && !/undefined|NaN/.test(card), name);
   }
   assert.equal(esc(`"<&>'`), "&quot;&lt;&amp;&gt;&#39;");
 });

@@ -1,22 +1,22 @@
-// Fetches live GitHub data and writes the cards into cards/.
+// Fetches live GitHub data and draws the profile card into cards/.
 //   GITHUB_TOKEN=... node scripts/generate.mjs [login]
 // Options:
 //   --from-file cards/data.json   render saved data instead of calling GitHub
-//   --all-themes                  also write every theme to cards/previews/
-// The theme comes from profile.config.json ("terminal", "meadow", "night", "clean").
+//   --all-palettes                also draw every color palette into cards/previews/
+// Colors, art and the "about" lines come from profile.config.json.
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fetchUserData } from "./github.mjs";
 import { computeStats } from "./stats.mjs";
 import { builderScore } from "./score.mjs";
-import { THEMES } from "./themes/index.mjs";
+import { profileCard, PALETTES } from "./card.mjs";
 
 const args = process.argv.slice(2);
 const fileIdx = args.indexOf("--from-file");
 const login = args.find((a, i) => !a.startsWith("--") && i !== fileIdx + 1) || process.env.GITHUB_LOGIN || "RyGuy108";
 const config = JSON.parse(await readFile("profile.config.json", "utf8"));
-const theme = THEMES[config.theme];
-if (!theme) throw new Error(`Unknown theme "${config.theme}". Pick one of: ${Object.keys(THEMES).join(", ")}`);
+if (!PALETTES[config.theme]) throw new Error(`Unknown theme "${config.theme}". Pick one of: ${Object.keys(PALETTES).join(", ")}`);
+const art = await readFile(config.art, "utf8");
 
 let stats;
 if (fileIdx >= 0) {
@@ -30,14 +30,12 @@ const updated = new Date().toISOString().slice(0, 10);
 
 await mkdir("cards", { recursive: true });
 await writeFile("cards/data.json", JSON.stringify(stats, null, 2) + "\n");
-await writeFile("cards/stats.svg", theme.statsCard(stats, updated));
-await writeFile("cards/highlights.svg", theme.highlightsCard(stats, updated));
+await writeFile("cards/profile.svg", profileCard(stats, config, art, updated));
 
-if (args.includes("--all-themes")) {
+if (args.includes("--all-palettes")) {
   await mkdir("cards/previews", { recursive: true });
-  for (const [name, t] of Object.entries(THEMES)) {
-    await writeFile(`cards/previews/${name}-stats.svg`, t.statsCard(stats, updated));
-    await writeFile(`cards/previews/${name}-highlights.svg`, t.highlightsCard(stats, updated));
+  for (const name of Object.keys(PALETTES)) {
+    await writeFile(`cards/previews/${name}.svg`, profileCard(stats, config, art, updated, name));
   }
 }
 

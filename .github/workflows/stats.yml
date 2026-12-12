@@ -1,4 +1,4 @@
-name: Update stats cards
+name: Update profile card
 
 on:
   schedule:
@@ -25,7 +25,7 @@ jobs:
           node-version: 22
       - run: npm test --silent
       - name: Generate cards from GitHub data
-        run: node scripts/generate.mjs "${{ github.repository_owner }}" --all-themes
+        run: node scripts/generate.mjs "${{ github.repository_owner }}" --all-palettes
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
@@ -35,5 +35,5 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update stats cards"
+          git commit -m "Update profile card"
           git push

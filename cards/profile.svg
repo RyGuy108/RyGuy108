@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="997" height="588" viewBox="0 0 997 588" role="img" aria-labelledby="t d">
+  <title id="t">Ryan Shankar</title>
+  <desc id="d">ASCII art of a Texas longhorn beside Ryan Shankar's details. School: UT Austin. Degree: B.S. CS + B.S. Math. Certificate: Quantum Information Science. Graduating: 2028. Experience: Debut, Magic Hour (YC W24), Jammy Chat. Research: UCLA, UT Austin, Algoverse. Interests: ML research, quant engineering. Awards: USAMO qualifier, AMC 12 perfect score. Awards.More: UIL CS State 2nd, Estimathon top 12. GitHub, all time: 438 contributions, 321 commits, 85 pull requests opened, 57 merged. Builder score 95 out of 100 (Prolific builder), from Ryan's own formula, not a GitHub rank.</desc>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-size: 13px; fill: #b8f2c4; white-space: pre; }
+    .art { font-size: 12px; fill: #ffb366; font-weight: 700; }
+    .key { fill: #7dffa1; font-weight: 700; } .val { fill: #b8f2c4; } .dim { fill: #5f8f6b; }
+    .accent { fill: #ffcc66; font-weight: 700; } .pink { fill: #ff8fb1; font-weight: 700; }
+  </style>
+  <rect width="997" height="588" rx="12" fill="#0d1110"/>
+  <path d="M0 12 a12 12 0 0 1 12 -12 h973 a12 12 0 0 1 12 12 v16 h-997 z" fill="#1a2420"/>
+  <circle cx="20" cy="14" r="5.5" fill="#ff5f56"/><circle cx="39" cy="14" r="5.5" fill="#ffbd2e"/><circle cx="58" cy="14" r="5.5" fill="#27c93f"/>
+  <text x="498.5" y="18" class="dim" text-anchor="middle" font-size="11">ryan@shankar — neofetch</text>
+  <text class="art" xml:space="preserve" x="24" y="88.6">:.                                                          .;</text>
+  <text class="art" xml:space="preserve" x="24" y="107.5"> =:                         .&#39;&#39;&#39;&#39;.                         &#39;+</text>
+  <text class="art" xml:space="preserve" x="24" y="126.4">  +=.                    :+*#######+;                     =+</text>
+  <text class="art" xml:space="preserve" x="24" y="145.3">   -%-.          .&#39;:;=*################*=;:&#39;.          .-#=</text>
+  <text class="art" xml:space="preserve" x="24" y="164.3">    &#39;*%*=--=++*#%%@@@@%****************%@@@@%%#*+==--=*%#:</text>
+  <text class="art" xml:space="preserve" x="24" y="183.1">      :+%%@@@@@@@@@@@@%******%%%%******%@@@@@@@@@@@@@%+:</text>
+  <text class="art" xml:space="preserve" x="24" y="202.0">         .&#39;::;;;;;;-++++*****%%%%*****++++-;;;;;;::&#39;.</text>
+  <text class="art" xml:space="preserve" x="24" y="220.9">                &#39;-=++++=+++**#%%%**++*=++++=-:</text>
+  <text class="art" xml:space="preserve" x="24" y="239.8">                ;++=-;:&#39;+::+*#%%%*+::+&#39;&#39;;-==+-</text>
+  <text class="art" xml:space="preserve" x="24" y="258.8">                .&#39;.     ---+*#%%#*+--=      &#39;.</text>
+  <text class="art" xml:space="preserve" x="24" y="277.6">                        &#39;+***#%%#***+;</text>
+  <text class="art" xml:space="preserve" x="24" y="296.6">                         +***#%%#***+.</text>
+  <text class="art" xml:space="preserve" x="24" y="315.4">                         -***#%%#***=</text>
+  <text class="art" xml:space="preserve" x="24" y="334.4">                         &#39;+**#%%#**+:</text>
+  <text class="art" xml:space="preserve" x="24" y="353.3">                          +**#%%#**+.</text>
+  <text class="art" xml:space="preserve" x="24" y="372.2">                          =***%%#**+</text>
+  <text class="art" xml:space="preserve" x="24" y="391.1">                          -***%%#**=</text>
+  <text class="art" xml:space="preserve" x="24" y="409.9">                          :++===+++;</text>
+  <text class="art" xml:space="preserve" x="24" y="428.9">                          &#39;========:</text>
+  <text class="art" xml:space="preserve" x="24" y="447.8">                          :=;-==-;=;</text>
+  <text class="art" xml:space="preserve" x="24" y="466.7">                          :-&#39;:==;&#39;-;</text>
+  <text class="art" xml:space="preserve" x="24" y="485.6">                           -======-.</text>
+  <text class="art" xml:space="preserve" x="24" y="504.5">                            &#39;;--;&#39;</text>
+  <text xml:space="preserve" x="504.40000000000003" y="54"><tspan class="key">ryan@shankar</tspan><tspan> </tspan><tspan class="dim">———————————————————————————————————————————————</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="72"><tspan class="key">School:</tspan><tspan class="dim"> .......................................... </tspan><tspan class="val">UT Austin</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="90"><tspan class="key">Degree:</tspan><tspan class="dim"> ................................ </tspan><tspan class="val">B.S. CS + B.S. Math</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="108"><tspan class="key">Certificate:</tspan><tspan class="dim"> ................... </tspan><tspan class="val">Quantum Information Science</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="126"><tspan class="key">Graduating:</tspan><tspan class="dim"> ........................................... </tspan><tspan class="val">2028</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="144"><tspan class="key">Experience:</tspan><tspan class="dim"> ......... </tspan><tspan class="val">Debut, Magic Hour (YC W24), Jammy Chat</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="162"><tspan class="key">Research:</tspan><tspan class="dim"> ....................... </tspan><tspan class="val">UCLA, UT Austin, Algoverse</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="180"><tspan class="key">Interests:</tspan><tspan class="dim"> .................. </tspan><tspan class="val">ML research, quant engineering</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="198"><tspan class="key">Awards:</tspan><tspan class="dim"> .............. </tspan><tspan class="val">USAMO qualifier, AMC 12 perfect score</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="216"><tspan class="key">Awards.More:</tspan><tspan class="dim"> ........... </tspan><tspan class="val">UIL CS State 2nd, Estimathon top 12</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="252"><tspan class="accent">— Contact </tspan><tspan class="dim">——————————————————————————————————————————————————</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="270"><tspan class="key">Website:</tspan><tspan class="dim"> ................................... </tspan><tspan class="val">ryanshankar.dev</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="288"><tspan class="key">LinkedIn:</tspan><tspan class="dim"> ........................ </tspan><tspan class="val">in/ryan-shankar-5853a1295</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="306"><tspan class="key">GitHub:</tspan><tspan class="dim"> ........................................... </tspan><tspan class="val">RyGuy108</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="342"><tspan class="accent">— GitHub Stats (all time, since 2022) </tspan><tspan class="dim">——————————————————————</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="360"><tspan class="key">Builder score:</tspan><tspan class="accent"> 95/100 </tspan><tspan class="pink">Prolific builder</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="378"><tspan class="dim">  # my own formula from GitHub data, not a GitHub rank</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="396"><tspan class="key">Contributions:</tspan><tspan class="dim"> ......... </tspan><tspan class="val">438</tspan><tspan>    </tspan><tspan class="key">Commits:</tspan><tspan class="dim"> ............... </tspan><tspan class="val">321</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="414"><tspan class="key">PRs opened:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">85</tspan><tspan>    </tspan><tspan class="key">PRs merged:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">57</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="432"><tspan class="key">Repos:</tspan><tspan class="dim"> .................. </tspan><tspan class="val">31</tspan><tspan>    </tspan><tspan class="key">Active days:</tspan><tspan class="dim"> ............ </tspan><tspan class="val">45</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="450"><tspan class="key">Busiest day:</tspan><tspan class="dim"> ... </tspan><tspan class="val">Dec 12 (67)</tspan><tspan>    </tspan><tspan class="key">Best streak:</tspan><tspan class="dim"> ........ </tspan><tspan class="val">6 days</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="468"><tspan class="key">Busiest month:</tspan><tspan class="dim"> ......................... </tspan><tspan class="val">November 2026 (178)</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="486"><tspan class="key">Top languages:</tspan><tspan class="dim"> ......... </tspan><tspan class="val">Python 49%, TypeScript 23%, HTML 8%</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="504"><tspan class="key">Top repos:</tspan><tspan class="dim"> ........ </tspan><tspan class="val">potted, claude-extension, research-atlas</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="522"><tspan class="key">Coding time:</tspan><tspan class="dim"> ...................... </tspan><tspan class="val">Evening coder, ~6 PM CST</tspan></text>
+  <text xml:space="preserve" x="504.40000000000003" y="540"><tspan class="key">Commits by hour:</tspan><tspan>  </tspan><tspan class="val">▃▁·····▂▁▅▄▅█▃▄▄▄▄█▂▇▇▅▃</tspan><tspan class="dim">  12a→11p</tspan></text>
+  <text x="24" y="572" class="dim" font-size="11">Stats from GitHub's API, redrawn daily · updated 2026-12-12 · longhorn drawn for this page</text>
+</svg>
