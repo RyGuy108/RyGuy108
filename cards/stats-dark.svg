@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="215" viewBox="0 0 495 215" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="228" viewBox="0 0 495 228" role="img" aria-labelledby="t d">
   <title id="t">Ryan Shankar's GitHub stats</title>
-  <desc id="d">Builder score 77 out of 100, from Ryan's own formula, not a GitHub rank. Pull requests (past year): 83. Public projects: 30. Languages used: 21. Contributions (past year): 417. Active days (past year): 37. Longest streak (past year): 6.</desc>
+  <desc id="d">Builder score 77 out of 100, from Ryan's own formula, not a GitHub rank. Pull requests (past year): 83. Public projects: 30. Languages used: 21. Contributions (past year): 418. Active days (past year): 37. Longest streak (past year): 6.</desc>
   <style>
     text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .title { font-size: 17px; font-weight: 600; fill: #e6edf3; }
@@ -9,12 +9,12 @@
     .score { font-size: 28px; font-weight: 700; fill: #e6edf3; }
     .small { font-size: 11px; fill: #8b949e; }
   </style>
-  <rect x="0.5" y="0.5" width="494" height="214" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="494" height="227" rx="6" fill="#0d1117" stroke="#30363d"/>
   <text x="25" y="34" class="title">Ryan Shankar's GitHub stats</text>
   <text x="25" y="66" class="label">Pull requests (past year)</text><text x="275" y="66" class="value" text-anchor="end">83</text>
   <text x="25" y="89" class="label">Public projects</text><text x="275" y="89" class="value" text-anchor="end">30</text>
   <text x="25" y="112" class="label">Languages used</text><text x="275" y="112" class="value" text-anchor="end">21</text>
-  <text x="25" y="135" class="label">Contributions (past year)</text><text x="275" y="135" class="value" text-anchor="end">417</text>
+  <text x="25" y="135" class="label">Contributions (past year)</text><text x="275" y="135" class="value" text-anchor="end">418</text>
   <text x="25" y="158" class="label">Active days (past year)</text><text x="275" y="158" class="value" text-anchor="end">37</text>
   <text x="25" y="181" class="label">Longest streak (past year)</text><text x="275" y="181" class="value" text-anchor="end">6</text>
   <circle cx="390" cy="112" r="46" fill="none" stroke="#21262d" stroke-width="8"/>
@@ -23,5 +23,5 @@
   <text x="390" y="122" class="score" text-anchor="middle">77</text>
   <text x="390" y="182" class="small" text-anchor="middle">Builder score / 100</text>
   <text x="390" y="196" class="small" text-anchor="middle">my own formula, not a GitHub rank</text>
-  <text x="25" y="201" class="small">From GitHub's API · updated 2026-12-12</text>
+  <text x="25" y="214" class="small">From GitHub's API · updated 2026-12-12</text>
 </svg>

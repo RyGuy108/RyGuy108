@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="350" height="206" viewBox="0 0 350 206" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="206" viewBox="0 0 410 206" role="img" aria-labelledby="t d">
   <title id="t">Most used languages</title>
   <desc id="d">Share of code by size across public, non-fork repositories, Jupyter notebooks excluded. Python 49.0%, TypeScript 23.2%, HTML 8.0%, C++ 6.7%, JavaScript 5.3%, CSS 3.3%, Other 4.4%.</desc>
   <style>
@@ -7,16 +7,16 @@
     .label { font-size: 13px; fill: #424a53; }
     .small { font-size: 11px; fill: #6e7781; }
   </style>
-  <rect x="0.5" y="0.5" width="349" height="205" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="409" height="205" rx="6" fill="#ffffff" stroke="#d0d7de"/>
   <text x="25" y="34" class="title">Most used languages</text>
-  <clipPath id="bar"><rect x="25" y="52" width="300" height="8" rx="4"/></clipPath>
-  <g clip-path="url(#bar)"><rect x="25" y="52" width="300" height="8" fill="#eaeef2"/><rect x="25.00" y="52" width="147.13" height="8" fill="#3572A5"/><rect x="172.13" y="52" width="69.69" height="8" fill="#3178c6"/><rect x="241.83" y="52" width="24.15" height="8" fill="#e34c26"/><rect x="265.97" y="52" width="19.99" height="8" fill="#f34b7d"/><rect x="285.96" y="52" width="15.93" height="8" fill="#f1e05a"/><rect x="301.89" y="52" width="9.98" height="8" fill="#663399"/><rect x="311.87" y="52" width="13.13" height="8" fill="#6e7781"/></g>
+  <clipPath id="bar"><rect x="25" y="52" width="360" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#bar)"><rect x="25" y="52" width="360" height="8" fill="#eaeef2"/><rect x="25.00" y="52" width="176.56" height="8" fill="#3572A5"/><rect x="201.56" y="52" width="83.63" height="8" fill="#3178c6"/><rect x="285.19" y="52" width="28.97" height="8" fill="#e34c26"/><rect x="314.17" y="52" width="23.99" height="8" fill="#f34b7d"/><rect x="338.16" y="52" width="19.11" height="8" fill="#f1e05a"/><rect x="357.27" y="52" width="11.98" height="8" fill="#663399"/><rect x="369.24" y="52" width="15.76" height="8" fill="#6e7781"/></g>
   <circle cx="30" cy="84" r="5" fill="#3572A5"/><text x="41" y="88" class="label">Python <tspan class="small">49.0%</tspan></text>
-  <circle cx="185" cy="84" r="5" fill="#3178c6"/><text x="196" y="88" class="label">TypeScript <tspan class="small">23.2%</tspan></text>
+  <circle cx="215" cy="84" r="5" fill="#3178c6"/><text x="226" y="88" class="label">TypeScript <tspan class="small">23.2%</tspan></text>
   <circle cx="30" cy="108" r="5" fill="#e34c26"/><text x="41" y="112" class="label">HTML <tspan class="small">8.0%</tspan></text>
-  <circle cx="185" cy="108" r="5" fill="#f34b7d"/><text x="196" y="112" class="label">C++ <tspan class="small">6.7%</tspan></text>
+  <circle cx="215" cy="108" r="5" fill="#f34b7d"/><text x="226" y="112" class="label">C++ <tspan class="small">6.7%</tspan></text>
   <circle cx="30" cy="132" r="5" fill="#f1e05a"/><text x="41" y="136" class="label">JavaScript <tspan class="small">5.3%</tspan></text>
-  <circle cx="185" cy="132" r="5" fill="#663399"/><text x="196" y="136" class="label">CSS <tspan class="small">3.3%</tspan></text>
+  <circle cx="215" cy="132" r="5" fill="#663399"/><text x="226" y="136" class="label">CSS <tspan class="small">3.3%</tspan></text>
   <circle cx="30" cy="156" r="5" fill="#6e7781"/><text x="41" y="160" class="label">Other <tspan class="small">4.4%</tspan></text>
   <text x="25" y="192" class="small">By code size in public repos, notebooks excluded · updated 2026-12-12</text>
 </svg>
