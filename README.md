@@ -22,7 +22,7 @@ quantitative and financial engineering close behind.
 ## About me
 
 - B.S. Computer Science + B.S. Mathematics at UT Austin, with a certificate in Quantum Information Science (expected May 2029)
-- Software engineering intern at Debut; before that, Magic Hour (YC W24) and Jammy Chat
+- Software engineering at Debut, Magic Hour (YC W24), and Jammy Chat
 - Interested in human–AI collaboration and in math-driven work toward stronger, safer AI systems that work alongside people
 
 ## Selected projects
