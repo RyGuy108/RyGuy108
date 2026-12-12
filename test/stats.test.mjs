@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { computeStats, longestStreak, languageShares, persona } from "../scripts/stats.mjs";
-import { profileCard, PALETTES } from "../scripts/card.mjs";
+import { allTimeCard } from "../scripts/card.mjs";
 import { esc } from "../scripts/format.mjs";
 import { rawFixture } from "./fixture.mjs";
 
@@ -36,7 +36,7 @@ test("highlights add up every contribution year", () => {
 
 test("private repos never appear by name", () => {
   assert.ok(!stats.highlights.topRepos.some((r) => r.name === "secret"));
-  assert.ok(!profileCard(stats, { about: [], contact: [] }, "x", "2026-12-12").includes("secret"));
+  assert.ok(!allTimeCard(stats, "2026-12-12").includes("secret"));
 });
 
 test("commit hours use the configured time zone", () => {
@@ -52,15 +52,11 @@ test("language shares leave out notebooks", () => {
   assert.equal(shares[0].share, 0.75);
 });
 
-test("the card escapes text, keeps the art, and says the score is not a GitHub rank", () => {
-  const config = { host: "octo@cat", about: [["School", "A & M"]], contact: [["Site", "<x>"]] };
-  const art = "  /\\\n <oo>\n";
-  for (const name of Object.keys(PALETTES)) {
-    const card = profileCard(stats, config, art, "2026-12-12", name);
-    assert.ok(card.includes("not a GitHub rank"), name);
-    assert.ok(card.includes("since 2025"), name);
-    assert.ok(card.includes("A &amp; M") && card.includes("&lt;x&gt;") && card.includes("&lt;oo&gt;"), name);
-    assert.ok(!card.includes("Octo <Cat>") && !/undefined|NaN/.test(card), name);
-  }
+test("the card escapes text and says the score is not a GitHub rank", () => {
+  const card = allTimeCard(stats, "2026-12-12");
+  assert.ok(card.includes("not a GitHub rank"));
+  assert.ok(card.includes("since 2025"));
+  assert.ok(!card.includes("Octo <Cat>") && card.includes("Octo &lt;Cat&gt;"));
+  assert.ok(!/undefined|NaN/.test(card));
   assert.equal(esc(`"<&>'`), "&quot;&lt;&amp;&gt;&#39;");
 });

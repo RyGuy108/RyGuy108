@@ -1,22 +1,3 @@
 {
-  "theme": "terminal",
-  "timeZone": "America/Chicago",
-  "art": "scripts/art/longhorn.txt",
-  "host": "ryan@shankar",
-  "about": [
-    ["School", "UT Austin"],
-    ["Degree", "B.S. CS + B.S. Math"],
-    ["Certificate", "Quantum Information Science"],
-    ["Graduating", "2028"],
-    ["Experience", "Debut, Magic Hour (YC W24), Jammy Chat"],
-    ["Research", "UCLA, UT Austin, Algoverse"],
-    ["Interests", "ML research, quant engineering"],
-    ["Awards", "USAMO qualifier, AMC 12 perfect score"],
-    ["Awards.More", "UIL CS State 2nd, Estimathon top 12"]
-  ],
-  "contact": [
-    ["Website", "ryanshankar.dev"],
-    ["LinkedIn", "in/ryan-shankar-5853a1295"],
-    ["GitHub", "RyGuy108"]
-  ]
+  "timeZone": "America/Chicago"
 }

@@ -1,6 +1,6 @@
 # How the builder score works
 
-The builder score on my profile card is my own formula. It is not GitHub's rank and not the
+The builder score on my stats card is my own formula. It is not GitHub's rank and not the
 grade from [github-readme-stats](https://github.com/anuraghazra/github-readme-stats).
 That grade puts a third of its weight on stars and compares everyone against all
 of GitHub. Mine weights building: opening pull requests, shipping projects, and working
@@ -40,23 +40,13 @@ Everything is in [`scripts/score.mjs`](scripts/score.mjs).
 
 ## The card
 
-[`cards/profile.svg`](cards/profile.svg) is one neofetch-style card: ASCII art of a
-Texas longhorn on the left, and "key: value" lines on the right.
-
-- **About and Contact lines** are set by hand in
-  [`profile.config.json`](profile.config.json) (`about`, `contact`, `host`).
-- **GitHub Stats lines** are all time, across every year GitHub has contributions
-  for: contributions, commits, pull requests opened and merged, new repos, active
-  days, longest streak, busiest day and month, top languages, top public repos, and
-  commits by hour of day. The coding time comes from the times of my commits to
-  public repos, in the time zone set in the config. Private repos only ever count
-  as totals, never by name.
-- **The longhorn** is an original drawing, turned into text by
-  [`scripts/art/longhorn.py`](scripts/art/longhorn.py) and saved in
-  [`scripts/art/longhorn.txt`](scripts/art/longhorn.txt). Point `art` in the config
-  at another text file to swap it.
-- **Colors:** set `theme` in the config to `terminal` (green) or `burnt-orange`.
-  Both are drawn into [`cards/previews`](cards/previews).
+[`cards/all-time.svg`](cards/all-time.svg) shows the builder score and all-time
+stats across every year GitHub has contributions for: contributions, commits,
+pull requests opened and merged, new repos, active days, longest streak, busiest
+day and month, favorite weekday, top languages, top public repos, and commits by
+hour of day. The coding personality comes from the times of my commits to public
+repos, in the time zone set in [`profile.config.json`](profile.config.json).
+Private repos only ever count as totals, never by name.
 
 ## Private work
 
