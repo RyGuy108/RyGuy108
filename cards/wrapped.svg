@@ -1,47 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="480" viewBox="0 0 840 480" role="img" aria-labelledby="t d">
   <title id="t">2026 Wrapped</title>
   <desc id="d">Ryan Shankar's 2026 on GitHub: 419 contributions, private repos not included. Commits: 308, PRs opened: 83, PRs merged: 56, New repos: 28, Active days: 37, Longest streak: 6. Busiest day: Dec 12 · 64, Busiest month: November · 178, Favorite day: Monday. Evening coder, most commits around 6 PM CST.</desc>
   <style>
-    text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
-    .label { font-size: 13.5px; fill: #424a53; }
-    .value { font-size: 13.5px; font-weight: 700; fill: #1f2328; }
-    .big { font-size: 40px; font-weight: 700; fill: #1f2328; }
-    .mid { font-size: 18px; font-weight: 700; fill: #1f2328; }
-    .score { font-size: 30px; font-weight: 700; fill: #1f2328; }
-    .accent { fill: #0969da; font-weight: 700; }
-    .small { font-size: 11.5px; fill: #6e7781; }
-    .tiny { font-size: 10.5px; fill: #6e7781; }
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-size: 13px; fill: #b8f2c4; white-space: pre; }
+    .dim { fill: #5f8f6b; } .hi { fill: #7dffa1; font-weight: 700; }
+    .amber { fill: #ffcc66; font-weight: 700; } .pink { fill: #ff8fb1; }
   </style>
-  <rect x="0.5" y="0.5" width="839" height="499" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="40" y="52" class="title" font-size="26">2026 <tspan class="accent">Wrapped</tspan></text>
-  <text x="40" y="74" class="small">Ryan Shankar's year on GitHub</text>
-  <rect x="28" y="86" width="252" height="238" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-  <text x="40" y="136" class="big">419</text>
-  <text x="40" y="156" class="label">contributions</text>
-  <text x="40" y="176" class="small">private repos not included</text>
-  <text x="40" y="210" class="mid" fill="#0969da">Evening coder</text>
-  <text x="40" y="228" class="small">most commits around 6 PM CST</text>
-  <text x="40" y="250" class="small">Top languages</text>
-  <text x="40" y="266" class="label"><tspan fill="#3572A5">●</tspan> Python <tspan class="small">48.9%</tspan></text>
-  <text x="40" y="285" class="label"><tspan fill="#3178c6">●</tspan> TypeScript <tspan class="small">23.2%</tspan></text>
-  <text x="40" y="304" class="label"><tspan fill="#e34c26">●</tspan> HTML <tspan class="small">8.0%</tspan></text>
-  <rect x="288" y="86" width="268" height="238" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-  <text x="300" y="112" class="mid">308</text><text x="300" y="130" class="small">Commits</text>
-  <text x="425" y="112" class="mid">83</text><text x="425" y="130" class="small">PRs opened</text>
-  <text x="300" y="176" class="mid">56</text><text x="300" y="194" class="small">PRs merged</text>
-  <text x="425" y="176" class="mid">28</text><text x="425" y="194" class="small">New repos</text>
-  <text x="300" y="240" class="mid">37</text><text x="300" y="258" class="small">Active days</text>
-  <text x="425" y="240" class="mid">6</text><text x="425" y="258" class="small">Longest streak</text>
-  <rect x="564" y="86" width="248" height="238" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-  <text x="572" y="108" class="small">Busiest day</text><text x="572" y="125" class="value">Dec 12 · 64</text>
-  <text x="572" y="146" class="small">Busiest month</text><text x="572" y="163" class="value">November · 178</text>
-  <text x="572" y="184" class="small">Favorite day</text><text x="572" y="201" class="value">Monday</text>
-  <text x="572" y="226" class="small">Top public repos</text>
-  <text x="572" y="244" class="label">1. potted <tspan class="small">109 commits</tspan></text>
-  <text x="572" y="263" class="label">2. claude-extension <tspan class="small">41 commits</tspan></text>
-  <text x="572" y="282" class="label">3. research-atlas <tspan class="small">39 commits</tspan></text>
-  <text x="40" y="342" class="small">Contributions by month</text>
-  <rect x="40.0" y="408.0" width="44" height="2.0" rx="5" fill="#54aeff" opacity="0.35"/><text x="62.0" y="428" class="tiny" text-anchor="middle">J</text><rect x="105.1" y="408.0" width="44" height="2.0" rx="5" fill="#54aeff" opacity="0.35"/><text x="127.1" y="428" class="tiny" text-anchor="middle">F</text><rect x="170.2" y="408.0" width="44" height="2.0" rx="5" fill="#54aeff" opacity="0.35"/><text x="192.2" y="428" class="tiny" text-anchor="middle">M</text><rect x="235.3" y="408.0" width="44" height="2.0" rx="5" fill="#54aeff" opacity="0.35"/><text x="257.3" y="428" class="tiny" text-anchor="middle">A</text><rect x="300.4" y="408.0" width="44" height="2.0" rx="5" fill="#54aeff" opacity="0.35"/><text x="322.4" y="428" class="tiny" text-anchor="middle">M</text><rect x="365.5" y="408.0" width="44" height="2.0" rx="5" fill="#54aeff" opacity="0.35"/><text x="387.5" y="428" class="tiny" text-anchor="middle">J</text><rect x="430.5" y="408.0" width="44" height="2.0" rx="5" fill="#54aeff" opacity="0.35"/><text x="452.5" y="428" class="tiny" text-anchor="middle">J</text><rect x="495.6" y="373.4" width="44" height="36.6" rx="5" fill="#54aeff" opacity="0.95"/><text x="517.6" y="428" class="tiny" text-anchor="middle">A</text><rect x="560.7" y="407.9" width="44" height="2.1" rx="5" fill="#54aeff" opacity="0.95"/><text x="582.7" y="428" class="tiny" text-anchor="middle">S</text><rect x="625.8" y="406.9" width="44" height="3.1" rx="5" fill="#54aeff" opacity="0.95"/><text x="647.8" y="428" class="tiny" text-anchor="middle">O</text><rect x="690.9" y="348.0" width="44" height="62.0" rx="5" fill="#54aeff" opacity="0.95"/><text x="712.9" y="428" class="tiny" text-anchor="middle">N</text><rect x="756.0" y="367.9" width="44" height="42.1" rx="5" fill="#54aeff" opacity="0.95"/><text x="778.0" y="428" class="tiny" text-anchor="middle">D</text>
-  <text x="40" y="452" class="small">From GitHub's API · private work counted only as totals · updated 2026-12-12</text>
+  <rect width="840" height="480" rx="10" fill="#0d1110"/>
+  <rect width="840" height="26" rx="10" fill="#21302a"/><rect y="16" width="840" height="10" fill="#21302a"/>
+  <circle cx="18" cy="13" r="5" fill="#ff5f56"/><circle cx="36" cy="13" r="5" fill="#ffbd2e"/><circle cx="54" cy="13" r="5" fill="#27c93f"/>
+  <text x="420" y="17" class="dim" text-anchor="middle" font-size="11">wrapped-2026.txt — zsh</text>
+  <text x="22" y="50" xml:space="preserve"><tspan class="hi">ryguy108@github</tspan><tspan class="dim">:~$ </tspan><tspan>cat wrapped-2026.txt</tspan></text>
+  <text x="22" y="71.6" xml:space="preserve"><tspan class="hi">__      _____    _   ___ ___ ___ ___    ___    __    ___    __ </tspan></text>
+  <text x="22" y="89.6" xml:space="preserve"><tspan class="amber">\ \    / / _ \  /_\ | _ \ _ \ __|   \  |_  )  /  \  |_  )  / / </tspan></text>
+  <text x="22" y="107.6" xml:space="preserve"><tspan class="hi"> \ \/\/ /|   / / _ \|  _/  _/ _|| |) |  / /  | () |  / /  / _ \</tspan></text>
+  <text x="22" y="125.60000000000001" xml:space="preserve"><tspan class="amber">  \_/\_/ |_|_\/_/ \_\_| |_| |___|___/  /___|  \__/  /___| \___/</tspan></text>
+  <text x="22" y="158" xml:space="preserve"><tspan class="dim">contributions ................ </tspan><tspan class="hi">419</tspan></text>
+  <text x="22" y="176" xml:space="preserve"><tspan class="dim">  # private repos not included</tspan></text>
+  <text x="22" y="201.20000000000002" xml:space="preserve"><tspan class="dim">commits ...................... </tspan><tspan class="hi">308</tspan></text>
+  <text x="22" y="219.20000000000002" xml:space="preserve"><tspan class="dim">prs opened .................... </tspan><tspan class="hi">83</tspan></text>
+  <text x="22" y="237.20000000000002" xml:space="preserve"><tspan class="dim">prs merged .................... </tspan><tspan class="hi">56</tspan></text>
+  <text x="22" y="255.20000000000002" xml:space="preserve"><tspan class="dim">new repos ..................... </tspan><tspan class="hi">28</tspan></text>
+  <text x="22" y="273.20000000000005" xml:space="preserve"><tspan class="dim">active days ................... </tspan><tspan class="hi">37</tspan></text>
+  <text x="22" y="291.20000000000005" xml:space="preserve"><tspan class="dim">longest streak ................. </tspan><tspan class="hi">6</tspan></text>
+  <text x="22" y="320" xml:space="preserve"><tspan class="amber">top languages</tspan></text>
+  <text x="22" y="338" xml:space="preserve"><tspan class="dim"> Python       </tspan><tspan class="hi">██████████░░░░░░░░░░</tspan><tspan class="dim"> 48.9%</tspan></text>
+  <text x="22" y="356" xml:space="preserve"><tspan class="dim"> TypeScript   </tspan><tspan class="hi">█████░░░░░░░░░░░░░░░</tspan><tspan class="dim"> 23.2%</tspan></text>
+  <text x="22" y="374" xml:space="preserve"><tspan class="dim"> HTML         </tspan><tspan class="hi">██░░░░░░░░░░░░░░░░░░</tspan><tspan class="dim"> 8.0%</tspan></text>
+  <text x="440" y="158" xml:space="preserve"><tspan class="pink">&gt; </tspan><tspan class="amber">Evening coder</tspan></text>
+  <text x="440" y="176" xml:space="preserve"><tspan class="dim">  most commits around 6 PM CST</tspan></text>
+  <text x="440" y="201.20000000000002" xml:space="preserve"><tspan class="dim">busiest day: </tspan><tspan class="hi">Dec 12 · 64</tspan></text>
+  <text x="440" y="219.20000000000002" xml:space="preserve"><tspan class="dim">busiest month: </tspan><tspan class="hi">November · 178</tspan></text>
+  <text x="440" y="237.20000000000002" xml:space="preserve"><tspan class="dim">favorite day: </tspan><tspan class="hi">Monday</tspan></text>
+  <text x="440" y="266" xml:space="preserve"><tspan class="amber">top public repos</tspan></text>
+  <text x="440" y="284" xml:space="preserve"><tspan class="dim"> 1. </tspan><tspan class="hi">potted</tspan><tspan class="dim"> (109 commits)</tspan></text>
+  <text x="440" y="302" xml:space="preserve"><tspan class="dim"> 2. </tspan><tspan class="hi">claude-extension</tspan><tspan class="dim"> (41 commits)</tspan></text>
+  <text x="440" y="320" xml:space="preserve"><tspan class="dim"> 3. </tspan><tspan class="hi">research-atlas</tspan><tspan class="dim"> (39 commits)</tspan></text>
+  <text x="440" y="345.2" xml:space="preserve"><tspan class="amber">contributions by month</tspan></text>
+  <text x="440" y="366.8" xml:space="preserve"><tspan class="hi">                      ▅  ▁  ▁  █  ▆</tspan></text>
+  <text x="440" y="384.8" xml:space="preserve"><tspan class="dim"> J  F  M  A  M  J  J  A  S  O  N  D</tspan></text>
+  <text x="22" y="420.8" xml:space="preserve"><tspan class="dim"># from GitHub&#39;s API · private work counted only as totals · updated 2026-12-12</tspan></text>
+  <text x="22" y="438.8" xml:space="preserve"><tspan class="hi">ryguy108@github</tspan><tspan class="dim">:~$ </tspan><tspan class="hi">█</tspan></text>
 </svg>
