@@ -18,7 +18,7 @@ const fmt = (n) => Number(n).toLocaleString("en-US");
 export function statsCard(stats, theme, updated) {
   const t = THEMES[theme];
   const { score, parts } = builderScore(stats);
-  const W = 495, H = 215;
+  const W = 495, H = 228;
   const rows = parts.map((p, i) => {
     const y = 66 + i * 23;
     return `<text x="25" y="${y}" class="label">${esc(p.label)}</text>` +
@@ -65,7 +65,7 @@ export function languagesCard(allTotals, theme, updated, top = 6) {
   const rest = languageTotals.slice(top).reduce((s, l) => s + l.bytes, 0);
   if (rest > 0) shown.push({ name: "Other", color: t.muted, bytes: rest });
 
-  const W = 350, barX = 25, barW = W - 50;
+  const W = 410, barX = 25, barW = W - 50;
   const rows = Math.ceil(shown.length / 2);
   const H = 92 + rows * 24 + 18;
 
@@ -79,7 +79,7 @@ export function languagesCard(allTotals, theme, updated, top = 6) {
 
   const legend = shown.map((l, i) => {
     const col = i % 2, row = Math.floor(i / 2);
-    const lx = barX + col * 155, ly = 88 + row * 24;
+    const lx = barX + col * 185, ly = 88 + row * 24;
     const pct = ((100 * l.bytes) / total).toFixed(1);
     return `<circle cx="${lx + 5}" cy="${ly - 4}" r="5" fill="${esc(l.color || t.muted)}"/>` +
       `<text x="${lx + 16}" y="${ly}" class="label">${esc(l.name)} <tspan class="small">${pct}%</tspan></text>`;
