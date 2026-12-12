@@ -53,41 +53,41 @@ export function statsCard(stats, updated) {
 export function wrappedCard(stats, updated) {
   const w = stats.wrapped;
   const f = wrappedFacts(stats);
-  const W = 840, H = 500;
+  const W = 840, H = 480;
   const user = stats.login.toLowerCase();
   const L = 22, R = 440; // left and right column x
   const out = [line(L, 0, [[`${user}@github`, "hi"], [":~$ ", "dim"], [`cat wrapped-${w.year}.txt`, ""]])];
 
   asciiBanner("WRAPPED", w.year).forEach((r, i) => out.push(line(L, 1.2 + i, [[r, i % 2 ? "amber" : "hi"]])));
 
-  let row = 6;
-  out.push(line(L, row, [[dots("contributions", fmt(w.contributions), 34), "dim"], [fmt(w.contributions), "hi"]]));
-  out.push(line(R, row, [["> ", "pink"], [f.persona, "amber"]]));
-  row++;
-  out.push(line(L, row, [[dots("  private", fmt(w.privateContributions), 34), "dim"], [fmt(w.privateContributions), "hi"], [` (${pct(w.privateShare)})`, "dim"]]));
-  out.push(line(R, row, [[`  ${f.personaLine}`, "dim"]]));
-  row++;
+  // Left column
+  out.push(line(L, 6, [[dots("contributions", fmt(w.contributions), 34), "dim"], [fmt(w.contributions), "hi"]]));
+  out.push(line(L, 7, w.privateContributions > 0
+    ? [[dots("  private", fmt(w.privateContributions), 34), "dim"], [fmt(w.privateContributions), "hi"], [` (${pct(w.privateShare)})`, "dim"]]
+    : [["  # private repos not included", "dim"]]));
   f.tiles.forEach(([label, value], i) => {
-    const r = row + 1 + i;
-    out.push(line(L, r, [[dots(label.toLowerCase(), fmt(value), 34), "dim"], [fmt(value), "hi"]]));
+    out.push(line(L, 8.4 + i, [[dots(label.toLowerCase(), fmt(value), 34), "dim"], [fmt(value), "hi"]]));
   });
-  f.highlights.forEach(([label, value], i) => {
-    out.push(line(R, row + 1 + i, [[`${label.toLowerCase()}: `, "dim"], [value, "hi"]]));
-  });
-  out.push(line(R, row + 4.4, [["top public repos", "amber"]]));
-  w.topRepos.forEach((r, i) => out.push(line(R, row + 5.4 + i, [[` ${i + 1}. `, "dim"], [r.name, "hi"], [` (${fmt(r.commits)} commits)`, "dim"]])));
-
-  row += 8.6;
-  out.push(line(L, row, [["top languages", "amber"]]));
+  out.push(line(L, 15, [["top languages", "amber"]]));
   stats.languageShares.slice(0, 3).forEach((l, i) => {
-    out.push(line(L, row + 1 + i, [[` ${l.name.padEnd(12)} `, "dim"], [bar(l.share, 20), "hi"], [` ${(100 * l.share).toFixed(1)}%`, "dim"]]));
+    out.push(line(L, 16 + i, [[` ${l.name.padEnd(12)} `, "dim"], [bar(l.share, 20), "hi"], [` ${(100 * l.share).toFixed(1)}%`, "dim"]]));
   });
+
+  // Right column
+  out.push(line(R, 6, [["> ", "pink"], [f.persona, "amber"]]));
+  out.push(line(R, 7, [[`  ${f.personaLine}`, "dim"]]));
+  f.highlights.forEach(([label, value], i) => {
+    out.push(line(R, 8.4 + i, [[`${label.toLowerCase()}: `, "dim"], [value, "hi"]]));
+  });
+  out.push(line(R, 12, [["top public repos", "amber"]]));
+  w.topRepos.forEach((r, i) => out.push(line(R, 13 + i, [[` ${i + 1}. `, "dim"], [r.name, "hi"], [` (${fmt(r.commits)} commits)`, "dim"]])));
   const max = Math.max(1, ...w.monthly);
   const spark = w.monthly.map((v) => (v ? SPARK[Math.min(7, Math.floor((v / max) * 7.999))] : " ")).join("  ");
-  out.push(line(R, row, [["contributions by month", "amber"]]));
-  out.push(line(R, row + 1.6, [[` ${spark}`, "hi"]]));
-  out.push(line(R, row + 2.6, [[` ${MONTH_LETTERS.join("  ")}`, "dim"]]));
+  out.push(line(R, 16.4, [["contributions by month", "amber"]]));
+  out.push(line(R, 17.6, [[` ${spark}`, "hi"]]));
+  out.push(line(R, 18.6, [[` ${MONTH_LETTERS.join("  ")}`, "dim"]]));
 
+  const row = 15.6;
   out.push(line(L, row + 5, [[`# from GitHub's API · private work counted only as totals · updated ${updated}`, "dim"]]));
   out.push(line(L, row + 6, [[`${user}@github`, "hi"], [":~$ ", "dim"], ["█", "hi"]]));
 

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500" role="img" aria-labelledby="t d">
   <title id="t">2026 Wrapped</title>
-  <desc id="d">Ryan Shankar's 2026 on GitHub: 419 contributions, 0 in private repos (0%). Commits: 308, PRs opened: 83, PRs merged: 56, New repos: 28, Active days: 37, Longest streak: 6. Busiest day: Dec 12 · 64, Busiest month: November · 178, Favorite day: Monday. Evening coder, most commits around 6 PM CST.</desc>
+  <desc id="d">Ryan Shankar's 2026 on GitHub: 419 contributions, private repos not included. Commits: 308, PRs opened: 83, PRs merged: 56, New repos: 28, Active days: 37, Longest streak: 6. Busiest day: Dec 12 · 64, Busiest month: November · 178, Favorite day: Monday. Evening coder, most commits around 6 PM CST.</desc>
   <style>
     text { font-family: 'Iowan Old Style', Palatino, Georgia, 'Times New Roman', serif; }
     .title { font-size: 20px; font-weight: 700; fill: #3f4a35; }
@@ -20,28 +20,28 @@
     <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/>
       <feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0 0.3  0 0 0 0.06 0"/></filter>
   </defs>
-  <rect width="840" height="470" rx="14" fill="url(#sky)"/>
-  <circle cx="770" cy="94" r="26" fill="#fff4c9" opacity="0.9"/>
+  <rect width="840" height="500" rx="14" fill="url(#sky)"/>
+  <circle cx="780" cy="40" r="22" fill="#fff4c9" opacity="0.9"/>
   <g fill="#fffaf0" opacity="0.85">
-      <ellipse cx="151.2" cy="75.2" rx="46" ry="15"/>
-      <ellipse cx="129.2" cy="67.2" rx="22" ry="14"/>
-      <ellipse cx="165.2" cy="63.2" rx="26" ry="17"/></g><g fill="#fffaf0" opacity="0.85">
-      <ellipse cx="520.8" cy="47" rx="36.800000000000004" ry="12"/>
-      <ellipse cx="503.19999999999993" cy="40.6" rx="17.6" ry="11.200000000000001"/>
-      <ellipse cx="532" cy="37.4" rx="20.8" ry="13.600000000000001"/></g><g fill="#fffaf0" opacity="0.85">
-      <ellipse cx="722.4" cy="103.4" rx="29.900000000000002" ry="9.75"/>
-      <ellipse cx="708.1" cy="98.2" rx="14.3" ry="9.1"/>
-      <ellipse cx="731.5" cy="95.60000000000001" rx="16.900000000000002" ry="11.05"/></g>
-  <path d="M0 418 C 168 378, 319.2 440, 487.2 406 S 722.4 382, 840 410 V 470 H 0 Z" fill="#b9d49a" opacity="0.9"/>
-  <path d="M0 442 C 210 420, 378 458, 588 434 S 772.8000000000001 430, 840 444 V 470 H 0 Z" fill="#9cc27f"/>
-  <circle cx="585.5" cy="455.6" r="2.9" fill="#ffffff"/><circle cx="373.6" cy="446.8" r="2.0" fill="#fff1a8"/><circle cx="713.1" cy="452.1" r="2.1" fill="#f3b391"/><circle cx="573.5" cy="437.9" r="2.0" fill="#f3b391"/><circle cx="199.1" cy="440.3" r="2.9" fill="#fff1a8"/><circle cx="778.9" cy="448.9" r="2.7" fill="#fff1a8"/><circle cx="409.9" cy="442.1" r="2.6" fill="#ffffff"/><circle cx="16.7" cy="460.3" r="1.7" fill="#ffffff"/><circle cx="340.0" cy="436.8" r="1.7" fill="#fff1a8"/><circle cx="717.7" cy="439.1" r="3.3" fill="#f6c6d0"/><circle cx="511.6" cy="456.1" r="1.6" fill="#f3b391"/><circle cx="42.6" cy="448.9" r="3.0" fill="#f3b391"/><circle cx="627.5" cy="436.7" r="1.7" fill="#fff1a8"/><circle cx="160.7" cy="440.0" r="2.3" fill="#f3b391"/><circle cx="214.8" cy="454.7" r="1.9" fill="#f6c6d0"/><circle cx="520.6" cy="447.6" r="3.2" fill="#fff1a8"/><circle cx="583.2" cy="458.1" r="1.6" fill="#f3b391"/><circle cx="674.1" cy="443.2" r="2.6" fill="#f6c6d0"/><circle cx="534.3" cy="459.2" r="2.6" fill="#f6c6d0"/><circle cx="211.7" cy="439.1" r="2.7" fill="#fff1a8"/><circle cx="103.9" cy="458.9" r="2.1" fill="#fff1a8"/><circle cx="11.8" cy="453.2" r="2.4" fill="#fff1a8"/><circle cx="576.5" cy="440.5" r="2.6" fill="#fff1a8"/><circle cx="601.2" cy="441.2" r="1.7" fill="#f6c6d0"/><circle cx="773.2" cy="459.6" r="1.8" fill="#f6c6d0"/><circle cx="148.6" cy="453.3" r="1.9" fill="#ffffff"/><circle cx="531.1" cy="440.1" r="2.2" fill="#f3b391"/><circle cx="491.0" cy="446.0" r="3.2" fill="#f3b391"/><circle cx="455.2" cy="456.0" r="2.2" fill="#ffffff"/><circle cx="192.0" cy="449.1" r="2.9" fill="#f6c6d0"/><circle cx="464.0" cy="458.6" r="2.7" fill="#f3b391"/><circle cx="672.6" cy="438.5" r="3.4" fill="#fff1a8"/><circle cx="486.0" cy="438.1" r="1.7" fill="#fff1a8"/><circle cx="215.1" cy="461.2" r="1.6" fill="#fff1a8"/><circle cx="789.8" cy="447.1" r="2.2" fill="#f6c6d0"/><circle cx="198.9" cy="439.9" r="2.5" fill="#f3b391"/><circle cx="266.6" cy="459.4" r="3.3" fill="#ffffff"/><circle cx="49.1" cy="438.1" r="2.3" fill="#f3b391"/>
-  <rect width="840" height="470" rx="14" filter="url(#paper)"/>
+      <ellipse cx="436.8" cy="34" rx="36.800000000000004" ry="12"/>
+      <ellipse cx="419.2" cy="27.6" rx="17.6" ry="11.200000000000001"/>
+      <ellipse cx="448" cy="24.4" rx="20.8" ry="13.600000000000001"/></g><g fill="#fffaf0" opacity="0.85">
+      <ellipse cx="588" cy="22" rx="27.599999999999998" ry="9"/>
+      <ellipse cx="574.8" cy="17.2" rx="13.2" ry="8.4"/>
+      <ellipse cx="596.4" cy="14.8" rx="15.6" ry="10.2"/></g><g fill="#fffaf0" opacity="0.85">
+      <ellipse cx="302.4" cy="26" rx="23" ry="7.5"/>
+      <ellipse cx="291.4" cy="22" rx="11" ry="7"/>
+      <ellipse cx="309.4" cy="20" rx="13" ry="8.5"/></g>
+  <path d="M0 466 C 168 450, 319.2 474, 487.2 460 S 722.4 448, 840 462 V 500 H 0 Z" fill="#b9d49a" opacity="0.9"/>
+  <path d="M0 482 C 210 470, 378 492, 588 478 S 772.8000000000001 474, 840 484 V 500 H 0 Z" fill="#9cc27f"/>
+  <circle cx="595.3" cy="481.4" r="3.1" fill="#fff1a8"/><circle cx="368.6" cy="494.8" r="2.9" fill="#fff1a8"/><circle cx="92.7" cy="493.6" r="3.1" fill="#ffffff"/><circle cx="830.4" cy="488.3" r="2.0" fill="#ffffff"/><circle cx="698.6" cy="490.9" r="2.2" fill="#fff1a8"/><circle cx="554.2" cy="489.5" r="3.0" fill="#fff1a8"/><circle cx="8.3" cy="494.7" r="2.6" fill="#ffffff"/><circle cx="265.0" cy="486.8" r="2.9" fill="#fff1a8"/><circle cx="255.4" cy="492.8" r="3.0" fill="#f6c6d0"/><circle cx="463.4" cy="487.4" r="2.2" fill="#f6c6d0"/><circle cx="490.7" cy="482.2" r="2.9" fill="#ffffff"/><circle cx="141.7" cy="488.3" r="1.7" fill="#f3b391"/><circle cx="573.7" cy="486.7" r="3.1" fill="#f6c6d0"/><circle cx="591.8" cy="490.9" r="2.9" fill="#ffffff"/><circle cx="177.1" cy="491.9" r="2.6" fill="#f6c6d0"/><circle cx="25.1" cy="490.6" r="2.6" fill="#fff1a8"/><circle cx="363.2" cy="482.4" r="3.2" fill="#ffffff"/><circle cx="5.7" cy="483.2" r="1.6" fill="#fff1a8"/><circle cx="173.2" cy="494.1" r="2.6" fill="#f6c6d0"/><circle cx="175.9" cy="487.5" r="2.4" fill="#fff1a8"/><circle cx="828.4" cy="488.2" r="1.9" fill="#f6c6d0"/><circle cx="593.8" cy="487.0" r="2.6" fill="#f6c6d0"/><circle cx="745.2" cy="493.5" r="3.2" fill="#fff1a8"/><circle cx="764.0" cy="485.7" r="2.5" fill="#f3b391"/><circle cx="680.9" cy="485.3" r="2.2" fill="#fff1a8"/><circle cx="400.1" cy="483.0" r="1.9" fill="#f3b391"/><circle cx="533.1" cy="490.7" r="2.9" fill="#ffffff"/><circle cx="240.6" cy="493.1" r="3.3" fill="#f6c6d0"/><circle cx="391.6" cy="486.9" r="2.6" fill="#ffffff"/><circle cx="396.3" cy="482.8" r="2.4" fill="#fff1a8"/><circle cx="802.2" cy="484.1" r="2.3" fill="#fff1a8"/><circle cx="430.9" cy="493.8" r="1.8" fill="#f6c6d0"/><circle cx="563.7" cy="484.5" r="1.7" fill="#f3b391"/><circle cx="334.2" cy="488.8" r="2.1" fill="#fff1a8"/><circle cx="456.6" cy="486.8" r="3.3" fill="#f6c6d0"/><circle cx="706.7" cy="492.3" r="2.6" fill="#fff1a8"/><circle cx="305.0" cy="492.6" r="1.9" fill="#f3b391"/><circle cx="478.4" cy="483.8" r="3.0" fill="#f6c6d0"/>
+  <rect width="840" height="500" rx="14" fill="#fff" fill-opacity="0" filter="url(#paper)"/>
   <text x="40" y="52" class="title" font-size="26">2026 <tspan class="accent">Wrapped</tspan></text>
   <text x="40" y="74" class="small">Ryan Shankar's year on GitHub</text>
   <rect x="28" y="86" width="252" height="238" rx="12" fill="rgba(255,253,246,0.72)" stroke="rgba(127,163,107,0.35)"/>
   <text x="40" y="136" class="big">419</text>
   <text x="40" y="156" class="label">contributions</text>
-  <text x="40" y="176" class="small">0 in private repos (0%)</text>
+  <text x="40" y="176" class="small">private repos not included</text>
   <text x="40" y="210" class="mid" fill="#d9825b">Evening coder</text>
   <text x="40" y="228" class="small">most commits around 6 PM CST</text>
   <text x="40" y="250" class="small">Top languages</text>

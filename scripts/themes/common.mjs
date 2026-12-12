@@ -41,7 +41,9 @@ export function wrappedFacts(stats) {
   const w = stats.wrapped;
   const p = w.persona;
   return {
-    privateLine: `${fmt(w.privateContributions)} in private repos (${pct(w.privateShare)})`,
+    privateLine: w.privateContributions > 0
+      ? `${fmt(w.privateContributions)} in private repos (${pct(w.privateShare)})`
+      : "private repos not included",
     tiles: [
       ["Commits", w.commits],
       ["PRs opened", w.prsOpened],

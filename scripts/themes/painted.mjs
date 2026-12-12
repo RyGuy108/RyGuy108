@@ -19,15 +19,15 @@ export const LOOKS = {
     bar: "#e8a87c",
     background(W, H) {
       const r = rng(W * 7 + H);
-      const clouds = [[0.18, 0.16, 1], [0.62, 0.1, 0.8], [0.86, 0.22, 0.65]].map(([x, y, s]) => {
-        const cx = x * W, cy = y * H;
+      const spots = W > 600 ? [[0.52 * W, 34, 0.8], [0.7 * W, 22, 0.6], [0.36 * W, 26, 0.5]] : [[W - 118, 26, 0.45]];
+      const clouds = spots.map(([cx, cy, s]) => {
         return `<g fill="#fffaf0" opacity="0.85">
       <ellipse cx="${cx}" cy="${cy}" rx="${46 * s}" ry="${15 * s}"/>
       <ellipse cx="${cx - 22 * s}" cy="${cy - 8 * s}" rx="${22 * s}" ry="${14 * s}"/>
       <ellipse cx="${cx + 14 * s}" cy="${cy - 12 * s}" rx="${26 * s}" ry="${17 * s}"/></g>`;
       }).join("");
       const flowers = Array.from({ length: Math.round(W / 22) }, () => {
-        const x = r() * W, y = H - 8 - r() * 26;
+        const x = r() * W, y = H - 5 - r() * 14;
         const c = ["#f6c6d0", "#fff1a8", "#ffffff", "#f3b391"][Math.floor(r() * 4)];
         return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(1.6 + r() * 1.8).toFixed(1)}" fill="${c}"/>`;
       }).join("");
@@ -39,12 +39,12 @@ export const LOOKS = {
       <feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0 0.3  0 0 0 0.06 0"/></filter>
   </defs>
   <rect width="${W}" height="${H}" rx="14" fill="url(#sky)"/>
-  <circle cx="${W - 70}" cy="${H * 0.2}" r="26" fill="#fff4c9" opacity="0.9"/>
+  <circle cx="${W - 60}" cy="40" r="22" fill="#fff4c9" opacity="0.9"/>
   ${clouds}
-  <path d="M0 ${H - 52} C ${W * 0.2} ${H - 92}, ${W * 0.38} ${H - 30}, ${W * 0.58} ${H - 64} S ${W * 0.86} ${H - 88}, ${W} ${H - 60} V ${H} H 0 Z" fill="#b9d49a" opacity="0.9"/>
-  <path d="M0 ${H - 28} C ${W * 0.25} ${H - 50}, ${W * 0.45} ${H - 12}, ${W * 0.7} ${H - 36} S ${W * 0.92} ${H - 40}, ${W} ${H - 26} V ${H} H 0 Z" fill="#9cc27f"/>
+  <path d="M0 ${H - 34} C ${W * 0.2} ${H - 50}, ${W * 0.38} ${H - 26}, ${W * 0.58} ${H - 40} S ${W * 0.86} ${H - 52}, ${W} ${H - 38} V ${H} H 0 Z" fill="#b9d49a" opacity="0.9"/>
+  <path d="M0 ${H - 18} C ${W * 0.25} ${H - 30}, ${W * 0.45} ${H - 8}, ${W * 0.7} ${H - 22} S ${W * 0.92} ${H - 26}, ${W} ${H - 16} V ${H} H 0 Z" fill="#9cc27f"/>
   ${flowers}
-  <rect width="${W}" height="${H}" rx="14" filter="url(#paper)"/>`;
+  <rect width="${W}" height="${H}" rx="14" fill="#fff" fill-opacity="0" filter="url(#paper)"/>`;
     },
   },
   night: {
@@ -95,7 +95,7 @@ function style(t) {
 export function statsCard(look, stats, updated) {
   const t = LOOKS[look];
   const { score, parts, title } = scoreInfo(stats);
-  const W = 495, H = 240;
+  const W = 495, H = 262;
   const rows = parts.map((p, i) => {
     const y = 72 + i * 23;
     return `<text x="28" y="${y}" class="label">${esc(p.label)}</text>` +
@@ -116,7 +116,7 @@ export function statsCard(look, stats, updated) {
   <text x="${cx}" y="${cy + r + 24}" class="label" text-anchor="middle" font-weight="700">${esc(title)}</text>
   <text x="${cx}" y="${cy + r + 40}" class="tiny" text-anchor="middle">builder score · my own formula,</text>
   <text x="${cx}" y="${cy + r + 53}" class="tiny" text-anchor="middle">not a GitHub rank</text>
-  <text x="28" y="${H - 18}" class="small">From GitHub's API · updated ${esc(updated)}</text>
+  <text x="28" y="222" class="small">From GitHub's API · updated ${esc(updated)}</text>
 </svg>
 `;
 }
@@ -125,7 +125,7 @@ export function wrappedCard(look, stats, updated) {
   const t = LOOKS[look];
   const w = stats.wrapped;
   const f = wrappedFacts(stats);
-  const W = 840, H = 470;
+  const W = 840, H = 500;
   const panel = (x, y, pw, ph) => `<rect x="${x}" y="${y}" width="${pw}" height="${ph}" rx="12" fill="${t.panel}" stroke="${t.panelStroke}"/>`;
 
   const tiles = f.tiles.map(([label, value], i) => {
@@ -173,7 +173,7 @@ export function wrappedCard(look, stats, updated) {
   ${repos}
   <text x="40" y="342" class="small">Contributions by month</text>
   ${bars}
-  <text x="40" y="${H - 18}" class="small">From GitHub's API · private work counted only as totals · updated ${esc(updated)}</text>
+  <text x="40" y="452" class="small">From GitHub's API · private work counted only as totals · updated ${esc(updated)}</text>
 </svg>
 `;
 }

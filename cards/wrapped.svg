@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500" role="img" aria-labelledby="t d">
   <title id="t">2026 Wrapped</title>
-  <desc id="d">Ryan Shankar's 2026 on GitHub: 419 contributions, 0 in private repos (0%). Commits: 308, PRs opened: 83, PRs merged: 56, New repos: 28, Active days: 37, Longest streak: 6. Busiest day: Dec 12 · 64, Busiest month: November · 178, Favorite day: Monday. Evening coder, most commits around 6 PM CST.</desc>
+  <desc id="d">Ryan Shankar's 2026 on GitHub: 419 contributions, private repos not included. Commits: 308, PRs opened: 83, PRs merged: 56, New repos: 28, Active days: 37, Longest streak: 6. Busiest day: Dec 12 · 64, Busiest month: November · 178, Favorite day: Monday. Evening coder, most commits around 6 PM CST.</desc>
   <style>
     text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
@@ -13,13 +13,13 @@
     .small { font-size: 11.5px; fill: #6e7781; }
     .tiny { font-size: 10.5px; fill: #6e7781; }
   </style>
-  <rect x="0.5" y="0.5" width="839" height="469" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="839" height="499" rx="8" fill="#ffffff" stroke="#d0d7de"/>
   <text x="40" y="52" class="title" font-size="26">2026 <tspan class="accent">Wrapped</tspan></text>
   <text x="40" y="74" class="small">Ryan Shankar's year on GitHub</text>
   <rect x="28" y="86" width="252" height="238" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
   <text x="40" y="136" class="big">419</text>
   <text x="40" y="156" class="label">contributions</text>
-  <text x="40" y="176" class="small">0 in private repos (0%)</text>
+  <text x="40" y="176" class="small">private repos not included</text>
   <text x="40" y="210" class="mid" fill="#0969da">Evening coder</text>
   <text x="40" y="228" class="small">most commits around 6 PM CST</text>
   <text x="40" y="250" class="small">Top languages</text>
