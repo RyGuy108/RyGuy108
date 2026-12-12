@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="240" viewBox="0 0 495 240" role="img" aria-labelledby="t d">
+  <title id="t">Ryan Shankar's GitHub stats</title>
+  <desc id="d">Builder score 95 out of 100 (Prolific builder), from Ryan's own formula, not a GitHub rank. Pull requests (past year): 83. Public projects: 31. Merged PRs (all time): 56. Contributions (past year): 419. Languages used: 21. Active days (past year): 37.</desc>
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+    .label { font-size: 13.5px; fill: #424a53; }
+    .value { font-size: 13.5px; font-weight: 700; fill: #1f2328; }
+    .big { font-size: 40px; font-weight: 700; fill: #1f2328; }
+    .mid { font-size: 18px; font-weight: 700; fill: #1f2328; }
+    .score { font-size: 30px; font-weight: 700; fill: #1f2328; }
+    .accent { fill: #0969da; font-weight: 700; }
+    .small { font-size: 11.5px; fill: #6e7781; }
+    .tiny { font-size: 10.5px; fill: #6e7781; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="239" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="40" class="title">Ryan Shankar's GitHub stats</text>
+  <text x="28" y="72" class="label">Pull requests (past year)</text><text x="280" y="72" class="value" text-anchor="end">83</text>
+  <text x="28" y="95" class="label">Public projects</text><text x="280" y="95" class="value" text-anchor="end">31</text>
+  <text x="28" y="118" class="label">Merged PRs (all time)</text><text x="280" y="118" class="value" text-anchor="end">56</text>
+  <text x="28" y="141" class="label">Contributions (past year)</text><text x="280" y="141" class="value" text-anchor="end">419</text>
+  <text x="28" y="164" class="label">Languages used</text><text x="280" y="164" class="value" text-anchor="end">21</text>
+  <text x="28" y="187" class="label">Active days (past year)</text><text x="280" y="187" class="value" text-anchor="end">37</text>
+  <circle cx="392" cy="112" r="44" fill="none" stroke="#eaeef2" stroke-width="9"/>
+  <circle cx="392" cy="112" r="44" fill="none" stroke="#0969da" stroke-width="9" stroke-linecap="round"
+          stroke-dasharray="262.64 276.46" transform="rotate(-90 392 112)"/>
+  <text x="392" y="123" class="score" text-anchor="middle">95</text>
+  <text x="392" y="180" class="label" text-anchor="middle" font-weight="700">Prolific builder</text>
+  <text x="392" y="196" class="tiny" text-anchor="middle">builder score · my own formula,</text>
+  <text x="392" y="209" class="tiny" text-anchor="middle">not a GitHub rank</text>
+  <text x="28" y="222" class="small">From GitHub's API · updated 2026-12-12</text>
+</svg>

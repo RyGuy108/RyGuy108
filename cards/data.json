@@ -1,0 +1,131 @@
+{
+  "login": "RyGuy108",
+  "name": "Ryan Shankar",
+  "pullRequests": 83,
+  "projects": 31,
+  "mergedPRs": 56,
+  "contributions": 419,
+  "languages": 21,
+  "activeDays": 37,
+  "languageShares": [
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "share": 0.4893304163602943
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "share": 0.23177996329946768
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "share": 0.08030224814623504
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "share": 0.06648924059754238
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "share": 0.055238729498737454
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "share": 0.03318852265726625
+    },
+    {
+      "name": "Other",
+      "color": null,
+      "share": 0.04367087944045693
+    }
+  ],
+  "wrapped": {
+    "year": 2026,
+    "contributions": 419,
+    "privateContributions": 0,
+    "privateShare": 0,
+    "commits": 308,
+    "prsOpened": 83,
+    "prsMerged": 56,
+    "reviews": 0,
+    "issues": 0,
+    "reposCreated": 28,
+    "activeDays": 37,
+    "longestStreak": 6,
+    "busiestDay": {
+      "date": "2026-12-12",
+      "count": 64
+    },
+    "busiestMonth": {
+      "name": "November",
+      "count": 178
+    },
+    "busiestWeekday": "Monday",
+    "monthly": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      105,
+      6,
+      9,
+      178,
+      121
+    ],
+    "topRepos": [
+      {
+        "name": "potted",
+        "commits": 109
+      },
+      {
+        "name": "claude-extension",
+        "commits": 41
+      },
+      {
+        "name": "research-atlas",
+        "commits": 39
+      }
+    ],
+    "hours": [
+      11,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      2,
+      20,
+      17,
+      17,
+      31,
+      13,
+      14,
+      15,
+      15,
+      16,
+      36,
+      6,
+      31,
+      27,
+      20,
+      9
+    ],
+    "persona": {
+      "name": "Evening coder",
+      "share": 0.46774193548387094,
+      "peakHour": 18,
+      "commits": 310
+    },
+    "timeZone": "America/Chicago"
+  }
+}

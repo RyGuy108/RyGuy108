@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="240" viewBox="0 0 495 240" role="img" aria-labelledby="t d">
+  <title id="t">Ryan Shankar's GitHub stats</title>
+  <desc id="d">Builder score 95 out of 100 (Prolific builder), from Ryan's own formula, not a GitHub rank. Pull requests (past year): 83. Public projects: 31. Merged PRs (all time): 56. Contributions (past year): 419. Languages used: 21. Active days (past year): 37.</desc>
+  <style>
+    text { font-family: 'Iowan Old Style', Palatino, Georgia, 'Times New Roman', serif; }
+    .title { font-size: 20px; font-weight: 700; fill: #3f4a35; }
+    .label { font-size: 13.5px; fill: #4f5a45; }
+    .value { font-size: 13.5px; font-weight: 700; fill: #3f4a35; }
+    .big { font-size: 40px; font-weight: 700; fill: #3f4a35; }
+    .mid { font-size: 18px; font-weight: 700; fill: #3f4a35; }
+    .score { font-size: 30px; font-weight: 700; fill: #3f4a35; }
+    .accent { fill: #d9825b; font-weight: 700; }
+    .small { font-size: 11.5px; fill: #7a826c; }
+    .tiny { font-size: 10.5px; fill: #7a826c; }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe0ee"/><stop offset="0.65" stop-color="#e9f3e4"/><stop offset="1" stop-color="#fbf0d9"/>
+    </linearGradient>
+    <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/>
+      <feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0 0.3  0 0 0 0.06 0"/></filter>
+  </defs>
+  <rect width="495" height="240" rx="14" fill="url(#sky)"/>
+  <circle cx="425" cy="48" r="26" fill="#fff4c9" opacity="0.9"/>
+  <g fill="#fffaf0" opacity="0.85">
+      <ellipse cx="89.1" cy="38.4" rx="46" ry="15"/>
+      <ellipse cx="67.1" cy="30.4" rx="22" ry="14"/>
+      <ellipse cx="103.1" cy="26.4" rx="26" ry="17"/></g><g fill="#fffaf0" opacity="0.85">
+      <ellipse cx="306.9" cy="24" rx="36.800000000000004" ry="12"/>
+      <ellipse cx="289.29999999999995" cy="17.6" rx="17.6" ry="11.200000000000001"/>
+      <ellipse cx="318.09999999999997" cy="14.399999999999999" rx="20.8" ry="13.600000000000001"/></g><g fill="#fffaf0" opacity="0.85">
+      <ellipse cx="425.7" cy="52.8" rx="29.900000000000002" ry="9.75"/>
+      <ellipse cx="411.4" cy="47.599999999999994" rx="14.3" ry="9.1"/>
+      <ellipse cx="434.8" cy="45" rx="16.900000000000002" ry="11.05"/></g>
+  <path d="M0 188 C 99 148, 188.1 210, 287.09999999999997 176 S 425.7 152, 495 180 V 240 H 0 Z" fill="#b9d49a" opacity="0.9"/>
+  <path d="M0 212 C 123.75 190, 222.75 228, 346.5 204 S 455.40000000000003 200, 495 214 V 240 H 0 Z" fill="#9cc27f"/>
+  <circle cx="332.6" cy="223.3" r="3.1" fill="#ffffff"/><circle cx="317.6" cy="208.8" r="3.4" fill="#fff1a8"/><circle cx="147.2" cy="220.9" r="3.3" fill="#f3b391"/><circle cx="437.9" cy="222.4" r="2.3" fill="#f3b391"/><circle cx="71.3" cy="215.7" r="1.9" fill="#ffffff"/><circle cx="1.1" cy="210.6" r="3.3" fill="#ffffff"/><circle cx="480.6" cy="227.4" r="2.7" fill="#fff1a8"/><circle cx="474.5" cy="224.8" r="3.0" fill="#fff1a8"/><circle cx="219.5" cy="230.4" r="2.3" fill="#fff1a8"/><circle cx="107.0" cy="214.1" r="2.3" fill="#ffffff"/><circle cx="70.7" cy="227.9" r="3.2" fill="#f3b391"/><circle cx="322.0" cy="209.6" r="2.2" fill="#f3b391"/><circle cx="440.5" cy="221.3" r="3.1" fill="#ffffff"/><circle cx="385.6" cy="221.2" r="3.2" fill="#f6c6d0"/><circle cx="187.1" cy="229.8" r="3.0" fill="#f3b391"/><circle cx="149.4" cy="210.9" r="3.4" fill="#ffffff"/><circle cx="60.0" cy="229.8" r="2.4" fill="#ffffff"/><circle cx="473.2" cy="220.2" r="2.0" fill="#ffffff"/><circle cx="353.6" cy="223.6" r="2.1" fill="#f3b391"/><circle cx="337.0" cy="210.0" r="2.7" fill="#fff1a8"/><circle cx="200.4" cy="227.4" r="2.9" fill="#ffffff"/><circle cx="47.6" cy="210.6" r="3.3" fill="#f3b391"/><circle cx="483.6" cy="207.0" r="1.7" fill="#fff1a8"/>
+  <rect width="495" height="240" rx="14" filter="url(#paper)"/>
+  <text x="28" y="40" class="title">Ryan Shankar's GitHub stats</text>
+  <text x="28" y="72" class="label">Pull requests (past year)</text><text x="280" y="72" class="value" text-anchor="end">83</text>
+  <text x="28" y="95" class="label">Public projects</text><text x="280" y="95" class="value" text-anchor="end">31</text>
+  <text x="28" y="118" class="label">Merged PRs (all time)</text><text x="280" y="118" class="value" text-anchor="end">56</text>
+  <text x="28" y="141" class="label">Contributions (past year)</text><text x="280" y="141" class="value" text-anchor="end">419</text>
+  <text x="28" y="164" class="label">Languages used</text><text x="280" y="164" class="value" text-anchor="end">21</text>
+  <text x="28" y="187" class="label">Active days (past year)</text><text x="280" y="187" class="value" text-anchor="end">37</text>
+  <circle cx="392" cy="112" r="44" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="9"/>
+  <circle cx="392" cy="112" r="44" fill="none" stroke="#d9825b" stroke-width="9" stroke-linecap="round"
+          stroke-dasharray="262.64 276.46" transform="rotate(-90 392 112)"/>
+  <text x="392" y="123" class="score" text-anchor="middle">95</text>
+  <text x="392" y="180" class="label" text-anchor="middle" font-weight="700">Prolific builder</text>
+  <text x="392" y="196" class="tiny" text-anchor="middle">builder score · my own formula,</text>
+  <text x="392" y="209" class="tiny" text-anchor="middle">not a GitHub rank</text>
+  <text x="28" y="222" class="small">From GitHub's API · updated 2026-12-12</text>
+</svg>
