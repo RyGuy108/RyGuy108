@@ -22,27 +22,44 @@ credit = 1 - 2^(-value / half)
 
 Reaching the **half** value earns 50% of that metric's credit, twice the half
 earns 75%, and no metric can pass 100%. The score is the weighted average of the
-credits, times 100, rounded.
+credits, times 100, rounded. The half values are set low on purpose, so this
+score is generous by design. The raw numbers on the card are never changed.
 
 | Metric | What it counts | Weight | Half |
 | --- | --- | --- | --- |
-| Pull requests | Pull requests opened in the past 365 days | 3 | 25 |
-| Public projects | Public repos I own that aren't forks | 3 | 10 |
-| Languages used | Distinct languages across those public repos | 2 | 5 |
-| Contributions | GitHub's contribution total for the past 365 days | 2 | 300 |
-| Active days | Days in the past 365 with at least one contribution | 1 | 60 |
-| Longest streak | Longest run of days in a row with contributions, past 365 days | 1 | 7 |
+| Pull requests | Pull requests opened in the past 365 days | 3 | 10 |
+| Public projects | Public repos I own that aren't forks | 3 | 5 |
+| Merged PRs | Pull requests of mine that were merged, all time | 2 | 10 |
+| Contributions | GitHub's contribution total for the past 365 days, private included | 2 | 150 |
+| Languages used | Distinct languages across my public repos | 2 | 3 |
+| Active days | Days in the past 365 with at least one contribution | 1 | 20 |
 
-The weights lean toward what I do most: pull requests, shipping projects, and
-working across languages. Stars and followers are left out on purpose. The weights and half values are in
-[`scripts/score.mjs`](scripts/score.mjs).
+Stars and followers are left out on purpose. The title under the score is
+"Prolific builder" from 90, "Steady shipper" from 75, "Rising builder" from 50.
+Everything is in [`scripts/score.mjs`](scripts/score.mjs).
+
+## Wrapped
+
+The wrapped card covers the current calendar year (the year before, during
+January): contributions, how many were in private repos, commits, pull requests
+opened and merged, new repos, active days, longest streak, busiest day and month,
+top public repos, top languages, and commits by month. The "coding personality"
+comes from the times of my commits to public repos, in the time zone set in
+[`profile.config.json`](profile.config.json). Private repos only ever appear as
+totals, never by name.
+
+## Themes
+
+Set `theme` in [`profile.config.json`](profile.config.json) to `terminal`,
+`meadow`, `night` or `clean`. The Action redraws the cards on the next push or
+run. Every theme is also drawn into [`cards/previews`](cards/previews).
 
 ## Private work
 
 With the default `GITHUB_TOKEN`, contributions to private repos count only if
 "Include private contributions on my profile" is on in GitHub settings, and then
 only as totals, never repo names. To use a personal access token instead, add it
-as the repository secret `STATS_TOKEN` (classic token with `read:user`). The
-language card always reads public repos only. It leaves Jupyter notebooks out of
-the percentages because notebook files are mostly saved outputs, which would
+as the repository secret `STATS_TOKEN` (classic token with `read:user`). Languages
+always come from public repos only. Jupyter notebooks are left out of the language
+percentages because notebook files are mostly saved outputs, which would
 drown out every other language. Notebooks still count toward "Languages used".
