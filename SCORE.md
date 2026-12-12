@@ -3,8 +3,8 @@
 The score on my stats card is my own formula. It is not GitHub's rank and not the
 grade from [github-readme-stats](https://github.com/anuraghazra/github-readme-stats).
 That grade puts a third of its weight on stars and compares everyone against all
-of GitHub. Mine weights consistent building: showing up often, opening pull
-requests, and shipping projects in several languages.
+of GitHub. Mine weights building: opening pull requests, shipping projects, and working
+across languages.
 
 Every number on the card is read from GitHub's API by
 [`scripts/generate.mjs`](scripts/generate.mjs), daily, by
@@ -26,14 +26,15 @@ credits, times 100, rounded.
 
 | Metric | What it counts | Weight | Half |
 | --- | --- | --- | --- |
-| Active days | Days in the past 365 with at least one contribution | 3 | 60 |
-| Contributions | GitHub's contribution total for the past 365 days | 2 | 400 |
-| Pull requests | Pull requests opened in the past 365 days | 2 | 25 |
-| Public projects | Public repos I own that aren't forks | 2 | 10 |
-| Longest streak | Longest run of days in a row with contributions, past 365 days | 1 | 14 |
-| Languages used | Distinct languages across those public repos | 1 | 5 |
+| Pull requests | Pull requests opened in the past 365 days | 3 | 25 |
+| Public projects | Public repos I own that aren't forks | 3 | 10 |
+| Languages used | Distinct languages across those public repos | 2 | 5 |
+| Contributions | GitHub's contribution total for the past 365 days | 2 | 300 |
+| Active days | Days in the past 365 with at least one contribution | 1 | 60 |
+| Longest streak | Longest run of days in a row with contributions, past 365 days | 1 | 7 |
 
-Stars and followers are left out on purpose. The weights and half values are in
+The weights lean toward what I do most: pull requests, shipping projects, and
+working across languages. Stars and followers are left out on purpose. The weights and half values are in
 [`scripts/score.mjs`](scripts/score.mjs).
 
 ## Private work

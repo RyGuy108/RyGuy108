@@ -5,12 +5,12 @@
 // earns 75%, and so on. The score is the weighted average of the credits, times 100.
 
 export const METRICS = [
-  { key: "activeDays",    label: "Active days (past year)",   weight: 3, half: 60 },
-  { key: "contributions", label: "Contributions (past year)", weight: 2, half: 400 },
-  { key: "pullRequests",  label: "Pull requests (past year)", weight: 2, half: 25 },
-  { key: "projects",      label: "Public projects",           weight: 2, half: 10 },
-  { key: "longestStreak", label: "Longest streak (past year)", weight: 1, half: 14 },
-  { key: "languages",     label: "Languages used",            weight: 1, half: 5 },
+  { key: "pullRequests",  label: "Pull requests (past year)", weight: 3, half: 25 },
+  { key: "projects",      label: "Public projects",           weight: 3, half: 10 },
+  { key: "languages",     label: "Languages used",            weight: 2, half: 5 },
+  { key: "contributions", label: "Contributions (past year)", weight: 2, half: 300 },
+  { key: "activeDays",    label: "Active days (past year)",   weight: 1, half: 60 },
+  { key: "longestStreak", label: "Longest streak (past year)", weight: 1, half: 7 },
 ];
 
 export function credit(value, half) {
