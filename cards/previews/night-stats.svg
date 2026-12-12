@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="262" viewBox="0 0 495 262" role="img" aria-labelledby="t d">
   <title id="t">Ryan Shankar's GitHub stats</title>
-  <desc id="d">Builder score 95 out of 100 (Prolific builder), from Ryan's own formula, not a GitHub rank. Pull requests (past year): 85. Public projects: 31. Merged PRs (all time): 56. Contributions (past year): 421. Languages used: 21. Active days (past year): 37.</desc>
+  <desc id="d">Builder score 95 out of 100 (Prolific builder), from Ryan's own formula, not a GitHub rank. Pull requests (past year): 85. Public projects: 31. Merged PRs (all time): 57. Contributions (past year): 422. Languages used: 21. Active days (past year): 37.</desc>
   <style>
     text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .title { font-size: 20px; font-weight: 700; fill: #f2f4ff; }
@@ -26,8 +26,8 @@
   <text x="28" y="40" class="title">Ryan Shankar's GitHub stats</text>
   <text x="28" y="72" class="label">Pull requests (past year)</text><text x="280" y="72" class="value" text-anchor="end">85</text>
   <text x="28" y="95" class="label">Public projects</text><text x="280" y="95" class="value" text-anchor="end">31</text>
-  <text x="28" y="118" class="label">Merged PRs (all time)</text><text x="280" y="118" class="value" text-anchor="end">56</text>
-  <text x="28" y="141" class="label">Contributions (past year)</text><text x="280" y="141" class="value" text-anchor="end">421</text>
+  <text x="28" y="118" class="label">Merged PRs (all time)</text><text x="280" y="118" class="value" text-anchor="end">57</text>
+  <text x="28" y="141" class="label">Contributions (past year)</text><text x="280" y="141" class="value" text-anchor="end">422</text>
   <text x="28" y="164" class="label">Languages used</text><text x="280" y="164" class="value" text-anchor="end">21</text>
   <text x="28" y="187" class="label">Active days (past year)</text><text x="280" y="187" class="value" text-anchor="end">37</text>
   <circle cx="392" cy="112" r="44" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="9"/>
