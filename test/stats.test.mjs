@@ -57,3 +57,11 @@ test("cards escape text and say the score is not a GitHub rank", () => {
   }
   assert.equal(esc(`"<&>'`), "&quot;&lt;&amp;&gt;&#39;");
 });
+
+test("language shares leave out notebooks", () => {
+  const svg = languagesCard(
+    [{ name: "Jupyter Notebook", color: "#DA5B0B", bytes: 900 }, { name: "Python", color: "#3572A5", bytes: 100 }],
+    "light", "2026-12-12");
+  assert.ok(svg.includes("Python <tspan class=\"small\">100.0%"));
+  assert.ok(!svg.includes("Jupyter Notebook <tspan"));
+});

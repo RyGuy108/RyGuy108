@@ -53,8 +53,13 @@ export function statsCard(stats, theme, updated) {
 `;
 }
 
-export function languagesCard(languageTotals, theme, updated, top = 6) {
+// Notebook files are mostly saved outputs (JSON, images), so their byte counts
+// would drown out every other language. They are left out of the shares only.
+export const EXCLUDED_FROM_SHARES = ["Jupyter Notebook"];
+
+export function languagesCard(allTotals, theme, updated, top = 6) {
   const t = THEMES[theme];
+  const languageTotals = allTotals.filter((l) => !EXCLUDED_FROM_SHARES.includes(l.name));
   const total = languageTotals.reduce((s, l) => s + l.bytes, 0) || 1;
   const shown = languageTotals.slice(0, top);
   const rest = languageTotals.slice(top).reduce((s, l) => s + l.bytes, 0);
@@ -82,7 +87,7 @@ export function languagesCard(languageTotals, theme, updated, top = 6) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">Most used languages</title>
-  <desc id="d">Share of code by size across public, non-fork repositories. ${shown.map((l) => `${l.name} ${((100 * l.bytes) / total).toFixed(1)}%`).join(", ")}.</desc>
+  <desc id="d">Share of code by size across public, non-fork repositories, Jupyter notebooks excluded. ${shown.map((l) => `${l.name} ${((100 * l.bytes) / total).toFixed(1)}%`).join(", ")}.</desc>
   <style>
     text { font-family: ${FONT}; }
     .title { font-size: 17px; font-weight: 600; fill: ${t.title}; }
@@ -94,7 +99,7 @@ export function languagesCard(languageTotals, theme, updated, top = 6) {
   <clipPath id="bar"><rect x="${barX}" y="52" width="${barW}" height="8" rx="4"/></clipPath>
   <g clip-path="url(#bar)"><rect x="${barX}" y="52" width="${barW}" height="8" fill="${t.track}"/>${segs}</g>
   ${legend}
-  <text x="25" y="${H - 14}" class="small">By code size in public repos · updated ${esc(updated)}</text>
+  <text x="25" y="${H - 14}" class="small">By code size in public repos, notebooks excluded · updated ${esc(updated)}</text>
 </svg>
 `;
 }

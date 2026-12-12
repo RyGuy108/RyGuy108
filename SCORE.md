@@ -43,4 +43,6 @@ With the default `GITHUB_TOKEN`, contributions to private repos count only if
 "Include private contributions on my profile" is on in GitHub settings, and then
 only as totals, never repo names. To use a personal access token instead, add it
 as the repository secret `STATS_TOKEN` (classic token with `read:user`). The
-language card always reads public repos only.
+language card always reads public repos only. It leaves Jupyter notebooks out of
+the percentages because notebook files are mostly saved outputs, which would
+drown out every other language. Notebooks still count toward "Languages used".
