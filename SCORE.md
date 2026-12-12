@@ -1,6 +1,6 @@
 # How the builder score works
 
-The score on my stats card is my own formula. It is not GitHub's rank and not the
+The builder score on my stats card is my own formula. It is not GitHub's rank and not the
 grade from [github-readme-stats](https://github.com/anuraghazra/github-readme-stats).
 That grade puts a third of its weight on stars and compares everyone against all
 of GitHub. Mine weights building: opening pull requests, shipping projects, and working
@@ -38,21 +38,15 @@ Stars and followers are left out on purpose. The title under the score is
 "Prolific builder" from 90, "Steady shipper" from 75, "Rising builder" from 50.
 Everything is in [`scripts/score.mjs`](scripts/score.mjs).
 
-## All-time highlights
+## The card
 
-The highlights card covers every year GitHub has contributions for:
-contributions, how many were in private repos, commits, pull requests opened and
-merged, new repos, active days, longest streak, busiest day and month, favorite
-weekday, top public repos, and commits by hour of day. The "coding personality"
-comes from the times of my commits to public repos, in the time zone set in
-[`profile.config.json`](profile.config.json). Private repos only ever appear as
-totals, never by name.
-
-## Themes
-
-Set `theme` in [`profile.config.json`](profile.config.json) to `terminal`,
-`meadow`, `night` or `clean`. The Action redraws the cards on the next push or
-run. Every theme is also drawn into [`cards/previews`](cards/previews).
+[`cards/all-time.svg`](cards/all-time.svg) shows the builder score and all-time
+stats across every year GitHub has contributions for: contributions, commits,
+pull requests opened and merged, new repos, active days, longest streak, busiest
+day and month, favorite weekday, top languages, top public repos, and commits by
+hour of day. The coding personality comes from the times of my commits to public
+repos, in the time zone set in [`profile.config.json`](profile.config.json).
+Private repos only ever count as totals, never by name.
 
 ## Private work
 
