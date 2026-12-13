@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470" role="img" aria-labelledby="t d">
   <title id="t">Ryan Shankar's all-time GitHub stats</title>
-  <desc id="d">Builder score 93 out of 100 (Prolific builder), from Ryan's own formula, not a GitHub rank. All time since 2022: 386 contributions, commits 287, PRs opened 68, PRs merged 41, new repos 30, active days 44, longest streak 6. busiest day: Nov 19 · 61, busiest month: November 2026 · 178, favorite day: Monday.</desc>
+  <desc id="d">Builder score 93 out of 100 (Prolific builder). All time since 2022: 386 contributions, commits 287, PRs opened 68, PRs merged 41, new repos 30, active days 44, longest streak 6. busiest day: Nov 19 · 61, busiest month: November 2026 · 178, favorite day: Monday.</desc>
   <style>
     text { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-size: 13px; fill: #b8f2c4; white-space: pre; }
     .dim { fill: #5f8f6b; } .hi { fill: #7dffa1; font-weight: 700; }
@@ -17,8 +17,7 @@
   <text xml:space="preserve" x="22" y="125.6"><tspan class="amber">/_/ \_\____|____|   |_| |___|_|  |_|___|</tspan></text>
   <text xml:space="preserve" x="440" y="75.2"><tspan class="amber">SCORE </tspan><tspan class="hi">█████████████████░</tspan><tspan class="amber"> 93/100</tspan></text>
   <text xml:space="preserve" x="440" y="95.0"><tspan>      </tspan><tspan class="pink">Prolific builder</tspan></text>
-  <text xml:space="preserve" x="440" y="114.8"><tspan class="dim"># my own formula, not a GitHub rank</tspan></text>
-  <text xml:space="preserve" x="440" y="132.8"><tspan class="dim"># since 2022 · see SCORE.md</tspan></text>
+  <text xml:space="preserve" x="440" y="114.8"><tspan class="dim"># since 2022</tspan></text>
   <text xml:space="preserve" x="22" y="161.6"><tspan class="dim">contributions ................ </tspan><tspan class="hi">386</tspan></text>
   <text xml:space="preserve" x="22" y="179.6"><tspan class="dim">  # private repos not included</tspan></text>
   <text xml:space="preserve" x="22" y="204.8"><tspan class="dim">commits ...................... </tspan><tspan class="hi">287</tspan></text>
@@ -43,6 +42,6 @@
   <text xml:space="preserve" x="440" y="348.8"><tspan class="amber">commits by hour</tspan></text>
   <text xml:space="preserve" x="440" y="368.6"><tspan class="hi"> ▃▁···▁·▂▁▅▅▄▂▂▅▄▄▃█▂█▇▅▃</tspan></text>
   <text xml:space="preserve" x="440" y="386.6"><tspan class="dim"> 12a   6a    12p   6p</tspan></text>
-  <text xml:space="preserve" x="22" y="417.2"><tspan class="dim"># from GitHub&#39;s API, redrawn daily · private work counted only as totals · updated 2026-12-12</tspan></text>
+  <text xml:space="preserve" x="22" y="417.2"><tspan class="dim"># from GitHub&#39;s API, redrawn daily · private work counted only as totals · updated 2026-12-13</tspan></text>
   <text xml:space="preserve" x="22" y="435.2"><tspan class="hi">ryguy108@github</tspan><tspan class="dim">:~$ </tspan><tspan class="hi">█</tspan></text>
 </svg>

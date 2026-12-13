@@ -52,9 +52,8 @@ test("language shares leave out notebooks", () => {
   assert.equal(shares[0].share, 0.75);
 });
 
-test("the card escapes text and says the score is not a GitHub rank", () => {
+test("the card escapes text and shows the time span", () => {
   const card = allTimeCard(stats, "2026-12-12");
-  assert.ok(card.includes("not a GitHub rank"));
   assert.ok(card.includes("since 2025"));
   assert.ok(!card.includes("Octo <Cat>") && card.includes("Octo &lt;Cat&gt;"));
   assert.ok(!/undefined|NaN/.test(card));

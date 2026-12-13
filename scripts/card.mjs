@@ -48,8 +48,7 @@ export function allTimeCard(stats, updated) {
   // Score, top right
   out.push(line(R, 1.4, [["SCORE ", "amber"], [bar(score / 100, 18), "hi"], [` ${score}/100`, "amber"]]));
   out.push(line(R, 2.5, [["      ", ""], [title, "pink"]]));
-  out.push(line(R, 3.6, [["# my own formula, not a GitHub rank", "dim"]]));
-  out.push(line(R, 4.6, [[`# ${since} · see SCORE.md`, "dim"]]));
+  out.push(line(R, 3.6, [[`# ${since}`, "dim"]]));
 
   // Left column
   out.push(line(L, 6.2, [[dots("contributions", fmt(w.contributions), 34), "dim"], [fmt(w.contributions), "hi"]]));
@@ -77,7 +76,7 @@ export function allTimeCard(stats, updated) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">${esc(stats.name || stats.login)}'s all-time GitHub stats</title>
-  <desc id="d">Builder score ${score} out of 100 (${esc(title)}), from Ryan's own formula, not a GitHub rank. All time ${esc(since)}: ${fmt(w.contributions)} contributions, ${tiles.map(([l, v]) => `${l} ${v}`).join(", ")}. ${facts.map(([l, v]) => `${l}: ${v}`).join(", ")}.</desc>
+  <desc id="d">Builder score ${score} out of 100 (${esc(title)}). All time ${esc(since)}: ${fmt(w.contributions)} contributions, ${tiles.map(([l, v]) => `${l} ${v}`).join(", ")}. ${facts.map(([l, v]) => `${l}: ${v}`).join(", ")}.</desc>
   <style>
     text { font-family: ${MONO}; font-size: 13px; fill: ${C.fg}; white-space: pre; }
     .dim { fill: ${C.dim}; } .hi { fill: ${C.hi}; font-weight: 700; }
