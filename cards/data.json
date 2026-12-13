@@ -1,116 +1,116 @@
 {
   "login": "RyGuy108",
   "name": "Ryan Shankar",
-  "pullRequests": 68,
-  "projects": 30,
-  "mergedPRs": 41,
-  "contributions": 370,
-  "languages": 23,
-  "activeDays": 36,
+  "pullRequests": 138,
+  "projects": 31,
+  "mergedPRs": 114,
+  "contributions": 653,
+  "languages": 24,
+  "activeDays": 37,
   "languageShares": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.5112081752180611
+      "share": 0.5494122596679502
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.2350265709819363
+      "share": 0.21024066983967873
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 0.07873315473368406
+      "share": 0.07091057379279085
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.06742057424801233
+      "share": 0.05937122606320659
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 0.03343396224020066
+      "share": 0.025866946157768182
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.028109610933294237
+      "share": 0.02078368078993776
     },
     {
       "name": "Other",
       "color": null,
-      "share": 0.046067951644811374
+      "share": 0.06341464368866774
     }
   ],
   "highlights": {
     "since": 2022,
-    "contributions": 386,
+    "contributions": 669,
     "privateContributions": 0,
     "privateShare": 0,
-    "commits": 287,
-    "prsOpened": 68,
-    "prsMerged": 41,
+    "commits": 498,
+    "prsOpened": 138,
+    "prsMerged": 114,
     "reviews": 0,
     "issues": 0,
-    "reposCreated": 30,
-    "activeDays": 44,
+    "reposCreated": 32,
+    "activeDays": 45,
     "longestStreak": 6,
     "busiestDay": {
-      "date": "2026-11-19",
-      "count": 61
+      "date": "2026-12-13",
+      "count": 192
     },
     "busiestMonth": {
-      "name": "November 2026",
-      "count": 178
+      "name": "December 2026",
+      "count": 358
     },
-    "busiestWeekday": "Monday",
+    "busiestWeekday": "Sunday",
     "topRepos": [
       {
+        "name": "conjecture-lab",
+        "commits": 162
+      },
+      {
         "name": "potted",
-        "commits": 109
+        "commits": 116
       },
       {
         "name": "research-atlas",
-        "commits": 39
-      },
-      {
-        "name": "dotfiles",
-        "commits": 17
+        "commits": 43
       }
     ],
     "hours": [
+      16,
+      3,
       12,
       3,
-      0,
-      0,
-      0,
+      2,
       1,
       0,
       7,
       2,
       20,
-      18,
-      15,
-      5,
-      7,
-      18,
-      17,
+      19,
+      19,
+      9,
+      12,
+      26,
+      19,
+      23,
+      25,
+      54,
       16,
-      13,
-      35,
-      7,
-      31,
-      28,
-      21,
-      13
+      40,
+      38,
+      91,
+      40
     ],
     "persona": {
       "name": "Evening coder",
-      "share": 0.5121107266435986,
-      "peakHour": 18,
-      "commits": 289
+      "share": 0.6116700201207244,
+      "peakHour": 22,
+      "commits": 497
     },
     "timeZone": "America/Chicago"
   }
