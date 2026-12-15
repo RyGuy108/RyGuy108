@@ -1,116 +1,116 @@
 {
   "login": "RyGuy108",
   "name": "Ryan Shankar",
-  "pullRequests": 149,
-  "projects": 28,
-  "mergedPRs": 126,
-  "contributions": 682,
-  "languages": 24,
-  "activeDays": 36,
+  "pullRequests": 188,
+  "projects": 31,
+  "mergedPRs": 164,
+  "contributions": 905,
+  "languages": 28,
+  "activeDays": 38,
   "languageShares": [
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "share": 0.306118171543506
+    },
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.5515282742982528
+      "share": 0.2862931047541526
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "share": 0.15949836500306247
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.20440123527518453
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
-      "share": 0.06943992855027446
+      "share": 0.1174100463466971
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.058097886233376
+      "share": 0.035272312483419124
     },
     {
-      "name": "CSS",
-      "color": "#663399",
-      "share": 0.02786834633318357
-    },
-    {
-      "name": "C",
-      "color": "#555555",
-      "share": 0.023896607915529184
+      "name": "HTML",
+      "color": "#e34c26",
+      "share": 0.03404055178482306
     },
     {
       "name": "Other",
       "color": null,
-      "share": 0.06476772139419941
+      "share": 0.061367448084339644
     }
   ],
   "highlights": {
     "since": 2022,
-    "contributions": 698,
+    "contributions": 921,
     "privateContributions": 0,
     "privateShare": 0,
-    "commits": 519,
-    "prsOpened": 149,
-    "prsMerged": 126,
+    "commits": 699,
+    "prsOpened": 188,
+    "prsMerged": 164,
     "reviews": 0,
     "issues": 0,
-    "reposCreated": 29,
-    "activeDays": 44,
+    "reposCreated": 33,
+    "activeDays": 46,
     "longestStreak": 6,
     "busiestDay": {
       "date": "2026-12-13",
-      "count": 239
+      "count": 314
     },
     "busiestMonth": {
       "name": "December 2026",
-      "count": 396
+      "count": 615
     },
     "busiestWeekday": "Sunday",
     "topRepos": [
       {
         "name": "conjecture-lab",
-        "commits": 187
+        "commits": 286
       },
       {
         "name": "potted",
-        "commits": 124
+        "commits": 136
       },
       {
-        "name": "research-atlas",
-        "commits": 44
+        "name": "iskcon-round-rock-crm",
+        "commits": 49
       }
     ],
     "hours": [
-      16,
-      3,
-      12,
+      33,
+      10,
+      18,
       4,
       2,
       1,
       1,
       7,
-      3,
+      4,
       23,
       23,
+      20,
       19,
-      9,
-      12,
-      25,
+      33,
       29,
-      30,
-      30,
-      52,
-      16,
-      39,
-      38,
-      88,
-      39
+      37,
+      35,
+      31,
+      54,
+      18,
+      40,
+      47,
+      96,
+      47
     ],
     "persona": {
       "name": "Evening coder",
-      "share": 0.5796545105566219,
+      "share": 0.5268987341772152,
       "peakHour": 22,
-      "commits": 521
+      "commits": 632
     },
     "timeZone": "America/Chicago"
   }
