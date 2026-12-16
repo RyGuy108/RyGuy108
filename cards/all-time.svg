@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470" role="img" aria-labelledby="t d">
   <title id="t">Ryan Shankar's all-time GitHub stats</title>
-  <desc id="d">Builder score 97 out of 100 (Prolific builder). All time since 2022: 921 contributions, commits 699, PRs opened 188, PRs merged 164, new repos 33, active days 46, longest streak 6. busiest day: Dec 13 · 314, busiest month: December 2026 · 615, favorite day: Sunday.</desc>
+  <desc id="d">Builder score 97 out of 100 (Prolific builder). All time since 2022: 922 contributions, commits 700, PRs opened 188, PRs merged 165, new repos 33, active days 46, longest streak 6. busiest day: Dec 13 · 314, busiest month: December 2026 · 616, favorite day: Sunday.</desc>
   <style>
     text { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-size: 13px; fill: #b8f2c4; white-space: pre; }
     .dim { fill: #5f8f6b; } .hi { fill: #7dffa1; font-weight: 700; }
@@ -18,22 +18,22 @@
   <text xml:space="preserve" x="440" y="75.2"><tspan class="amber">SCORE </tspan><tspan class="hi">█████████████████░</tspan><tspan class="amber"> 97/100</tspan></text>
   <text xml:space="preserve" x="440" y="95.0"><tspan>      </tspan><tspan class="pink">Prolific builder</tspan></text>
   <text xml:space="preserve" x="440" y="114.8"><tspan class="dim"># since 2022</tspan></text>
-  <text xml:space="preserve" x="22" y="161.6"><tspan class="dim">contributions ................ </tspan><tspan class="hi">921</tspan></text>
+  <text xml:space="preserve" x="22" y="161.6"><tspan class="dim">contributions ................ </tspan><tspan class="hi">922</tspan></text>
   <text xml:space="preserve" x="22" y="179.6"><tspan class="dim">  # private repos not included</tspan></text>
-  <text xml:space="preserve" x="22" y="204.8"><tspan class="dim">commits ...................... </tspan><tspan class="hi">699</tspan></text>
+  <text xml:space="preserve" x="22" y="204.8"><tspan class="dim">commits ...................... </tspan><tspan class="hi">700</tspan></text>
   <text xml:space="preserve" x="22" y="222.8"><tspan class="dim">PRs opened ................... </tspan><tspan class="hi">188</tspan></text>
-  <text xml:space="preserve" x="22" y="240.8"><tspan class="dim">PRs merged ................... </tspan><tspan class="hi">164</tspan></text>
+  <text xml:space="preserve" x="22" y="240.8"><tspan class="dim">PRs merged ................... </tspan><tspan class="hi">165</tspan></text>
   <text xml:space="preserve" x="22" y="258.8"><tspan class="dim">new repos ..................... </tspan><tspan class="hi">33</tspan></text>
   <text xml:space="preserve" x="22" y="276.8"><tspan class="dim">active days ................... </tspan><tspan class="hi">46</tspan></text>
   <text xml:space="preserve" x="22" y="294.8"><tspan class="dim">longest streak ................. </tspan><tspan class="hi">6</tspan></text>
   <text xml:space="preserve" x="22" y="323.6"><tspan class="amber">top languages</tspan></text>
-  <text xml:space="preserve" x="22" y="341.6"><tspan class="dim"> PHP          </tspan><tspan class="hi">██████░░░░░░░░░░░░░░</tspan><tspan class="dim"> 30.6%</tspan></text>
-  <text xml:space="preserve" x="22" y="359.6"><tspan class="dim"> Python       </tspan><tspan class="hi">██████░░░░░░░░░░░░░░</tspan><tspan class="dim"> 28.6%</tspan></text>
-  <text xml:space="preserve" x="22" y="377.6"><tspan class="dim"> JavaScript   </tspan><tspan class="hi">███░░░░░░░░░░░░░░░░░</tspan><tspan class="dim"> 15.9%</tspan></text>
+  <text xml:space="preserve" x="22" y="341.6"><tspan class="dim"> PHP          </tspan><tspan class="hi">███████░░░░░░░░░░░░░</tspan><tspan class="dim"> 33.0%</tspan></text>
+  <text xml:space="preserve" x="22" y="359.6"><tspan class="dim"> JavaScript   </tspan><tspan class="hi">██████░░░░░░░░░░░░░░</tspan><tspan class="dim"> 28.8%</tspan></text>
+  <text xml:space="preserve" x="22" y="377.6"><tspan class="dim"> Python       </tspan><tspan class="hi">████░░░░░░░░░░░░░░░░</tspan><tspan class="dim"> 17.5%</tspan></text>
   <text xml:space="preserve" x="440" y="161.6"><tspan class="pink">&gt; </tspan><tspan class="amber">Evening coder</tspan></text>
   <text xml:space="preserve" x="440" y="179.6"><tspan class="dim">  most commits around 10 PM CST</tspan></text>
   <text xml:space="preserve" x="440" y="204.8"><tspan class="dim">busiest day: </tspan><tspan class="hi">Dec 13 · 314</tspan></text>
-  <text xml:space="preserve" x="440" y="222.8"><tspan class="dim">busiest month: </tspan><tspan class="hi">December 2026 · 615</tspan></text>
+  <text xml:space="preserve" x="440" y="222.8"><tspan class="dim">busiest month: </tspan><tspan class="hi">December 2026 · 616</tspan></text>
   <text xml:space="preserve" x="440" y="240.8"><tspan class="dim">favorite day: </tspan><tspan class="hi">Sunday</tspan></text>
   <text xml:space="preserve" x="440" y="269.6"><tspan class="amber">top public repos</tspan></text>
   <text xml:space="preserve" x="440" y="287.6"><tspan class="dim"> 1. </tspan><tspan class="hi">conjecture-lab</tspan><tspan class="dim"> (286 commits)</tspan></text>
@@ -42,6 +42,6 @@
   <text xml:space="preserve" x="440" y="348.8"><tspan class="amber">commits by hour</tspan></text>
   <text xml:space="preserve" x="440" y="368.6"><tspan class="hi"> ▃▁▂▁▁▁▁▁▁▂▂▂▂▃▃▄▃▃▅▂▄▄█▄</tspan></text>
   <text xml:space="preserve" x="440" y="386.6"><tspan class="dim"> 12a   6a    12p   6p</tspan></text>
-  <text xml:space="preserve" x="22" y="417.2"><tspan class="dim"># from GitHub&#39;s API, redrawn daily · private work counted only as totals · updated 2026-12-15</tspan></text>
+  <text xml:space="preserve" x="22" y="417.2"><tspan class="dim"># from GitHub&#39;s API, redrawn daily · private work counted only as totals · updated 2026-12-16</tspan></text>
   <text xml:space="preserve" x="22" y="435.2"><tspan class="hi">ryguy108@github</tspan><tspan class="dim">:~$ </tspan><tspan class="hi">█</tspan></text>
 </svg>
