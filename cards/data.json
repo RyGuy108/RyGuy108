@@ -1,75 +1,75 @@
 {
   "login": "RyGuy108",
   "name": "Ryan Shankar",
-  "pullRequests": 270,
+  "pullRequests": 295,
   "projects": 46,
-  "mergedPRs": 246,
-  "contributions": 1264,
+  "mergedPRs": 267,
+  "contributions": 1337,
   "languages": 29,
-  "activeDays": 42,
+  "activeDays": 43,
   "languageShares": [
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "share": 0.2999886361313123
+      "share": 0.2969109413701844
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.2632838252677224
+      "share": 0.2600193056502705
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.2268663195675074
+      "share": 0.2318647906633264
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.11572134152447157
+      "share": 0.11686135000865684
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.019632631419821005
+      "share": 0.019368883525962884
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 0.01904548576845196
+      "share": 0.018789625682683598
     },
     {
       "name": "Other",
       "color": null,
-      "share": 0.055461760320713295
+      "share": 0.05618510309891536
     }
   ],
   "highlights": {
     "since": 2022,
-    "contributions": 1280,
+    "contributions": 1353,
     "privateContributions": 0,
     "privateShare": 0,
-    "commits": 949,
-    "prsOpened": 270,
-    "prsMerged": 246,
+    "commits": 997,
+    "prsOpened": 295,
+    "prsMerged": 267,
     "reviews": 0,
     "issues": 11,
     "reposCreated": 49,
-    "activeDays": 50,
-    "longestStreak": 8,
+    "activeDays": 51,
+    "longestStreak": 9,
     "busiestDay": {
       "date": "2026-12-13",
       "count": 355
     },
     "busiestMonth": {
       "name": "December 2026",
-      "count": 974
+      "count": 1047
     },
     "busiestWeekday": "Sunday",
     "topRepos": [
       {
         "name": "conjecture-lab",
-        "commits": 469
+        "commits": 483
       },
       {
         "name": "potted",
@@ -77,40 +77,40 @@
       },
       {
         "name": "iskcon-round-rock-crm",
-        "commits": 57
+        "commits": 85
       }
     ],
     "hours": [
       48,
       38,
-      37,
-      17,
+      44,
+      19,
       23,
       12,
       8,
       15,
       8,
       27,
-      37,
+      42,
+      58,
+      38,
       36,
       31,
-      36,
-      31,
-      49,
+      50,
       35,
       38,
-      62,
+      64,
       19,
       40,
-      55,
+      57,
       109,
       70
     ],
     "persona": {
       "name": "Evening coder",
-      "share": 0.4460839954597049,
+      "share": 0.42734122712594186,
       "peakHour": 22,
-      "commits": 881
+      "commits": 929
     },
     "timeZone": "America/Chicago"
   }
