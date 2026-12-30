@@ -1,69 +1,69 @@
 {
   "login": "RyGuy108",
   "name": "Ryan Shankar",
-  "pullRequests": 555,
+  "pullRequests": 602,
   "projects": 46,
-  "mergedPRs": 520,
-  "contributions": 2594,
-  "languages": 26,
-  "activeDays": 52,
+  "mergedPRs": 567,
+  "contributions": 2688,
+  "languages": 27,
+  "activeDays": 53,
   "languageShares": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.6250177558666642
+      "share": 0.6189198397168664
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.14184923200665248
+      "share": 0.15263882922084523
     },
     {
       "name": "TeX",
       "color": "#3D6117",
-      "share": 0.05185591299839959
+      "share": 0.050568440458274314
     },
     {
       "name": "C",
       "color": "#555555",
-      "share": 0.04816999490180284
+      "share": 0.04697403590488074
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.04111881276196225
+      "share": 0.040097919690130435
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 0.03287471268059733
+      "share": 0.03212109947612995
     },
     {
       "name": "Other",
       "color": null,
-      "share": 0.05911357878392135
+      "share": 0.058679835532872905
     }
   ],
   "highlights": {
     "since": 2022,
-    "contributions": 2610,
+    "contributions": 2704,
     "privateContributions": 0,
     "privateShare": 0,
-    "commits": 1994,
-    "prsOpened": 555,
-    "prsMerged": 520,
+    "commits": 2041,
+    "prsOpened": 602,
+    "prsMerged": 567,
     "reviews": 0,
     "issues": 11,
     "reposCreated": 49,
-    "activeDays": 60,
-    "longestStreak": 18,
+    "activeDays": 61,
+    "longestStreak": 19,
     "busiestDay": {
       "date": "2026-12-13",
       "count": 355
     },
     "busiestMonth": {
       "name": "December 2026",
-      "count": 2304
+      "count": 2398
     },
     "busiestWeekday": "Sunday",
     "topRepos": [
@@ -76,13 +76,13 @@
         "commits": 145
       },
       {
-        "name": "commonroll",
-        "commits": 117
+        "name": "intuitread",
+        "commits": 136
       }
     ],
     "hours": [
-      74,
-      95,
+      75,
+      96,
       79,
       49,
       53,
@@ -93,24 +93,24 @@
       60,
       60,
       92,
-      66,
+      68,
       76,
       82,
-      91,
-      102,
-      84,
-      149,
-      82,
-      93,
-      124,
-      187,
-      128
+      96,
+      104,
+      88,
+      151,
+      87,
+      98,
+      133,
+      193,
+      133
     ],
     "persona": {
       "name": "Evening coder",
-      "share": 0.44,
+      "share": 0.4477687626774848,
       "peakHour": 22,
-      "commits": 1925
+      "commits": 1972
     },
     "timeZone": "America/Chicago"
   }
