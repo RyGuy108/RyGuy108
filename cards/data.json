@@ -1,79 +1,79 @@
 {
   "login": "RyGuy108",
   "name": "Ryan Shankar",
-  "pullRequests": 638,
+  "pullRequests": 678,
   "projects": 46,
-  "mergedPRs": 603,
-  "contributions": 2780,
+  "mergedPRs": 641,
+  "contributions": 2937,
   "languages": 27,
-  "activeDays": 54,
+  "activeDays": 55,
   "languageShares": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.6061609814450766
+      "share": 0.602068928913493
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.17314497685596153
+      "share": 0.18032359277971471
     },
     {
       "name": "TeX",
       "color": "#3D6117",
-      "share": 0.04822833719790035
+      "share": 0.04871069637393472
     },
     {
       "name": "C",
       "color": "#555555",
-      "share": 0.04480026717525901
+      "share": 0.04346516963107287
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.0382423498574299
+      "share": 0.037770153414435244
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 0.030634664677475033
+      "share": 0.029405288647781063
     },
     {
       "name": "Other",
       "color": null,
-      "share": 0.0587884227908976
+      "share": 0.05825617023956842
     }
   ],
   "highlights": {
     "since": 2022,
-    "contributions": 2796,
+    "contributions": 2953,
     "privateContributions": 0,
     "privateShare": 0,
-    "commits": 2097,
-    "prsOpened": 638,
-    "prsMerged": 603,
+    "commits": 2214,
+    "prsOpened": 678,
+    "prsMerged": 641,
     "reviews": 0,
     "issues": 11,
     "reposCreated": 49,
-    "activeDays": 62,
-    "longestStreak": 20,
+    "activeDays": 63,
+    "longestStreak": 21,
     "busiestDay": {
       "date": "2026-12-13",
       "count": 355
     },
     "busiestMonth": {
       "name": "December 2026",
-      "count": 2490
+      "count": 2557
     },
     "busiestWeekday": "Sunday",
     "topRepos": [
       {
         "name": "conjecture-lab",
-        "commits": 1375
+        "commits": 1457
       },
       {
         "name": "intuitread",
-        "commits": 166
+        "commits": 188
       },
       {
         "name": "potted",
@@ -81,36 +81,36 @@
       }
     ],
     "hours": [
-      75,
-      96,
-      79,
-      49,
-      53,
-      37,
-      22,
-      21,
-      19,
-      60,
-      60,
-      92,
-      68,
-      76,
-      82,
-      96,
-      104,
+      85,
+      103,
       88,
+      50,
+      55,
+      37,
+      24,
+      22,
+      20,
+      60,
+      64,
+      94,
+      76,
+      77,
+      84,
+      99,
+      110,
+      89,
       162,
       96,
-      103,
-      134,
-      195,
-      135
+      105,
+      156,
+      209,
+      141
     ],
     "persona": {
       "name": "Evening coder",
-      "share": 0.45604395604395603,
+      "share": 0.45489078822412155,
       "peakHour": 22,
-      "commits": 2002
+      "commits": 2106
     },
     "timeZone": "America/Chicago"
   }
